@@ -3,9 +3,11 @@
   <img src="art/the-deep-end.svg" width="100%" alt="Shrek696, Professional Vibe Coder, floats on a rubber duck while five AI divers debug the software below.">
 </picture></p>
 
-<h3 align="center">Five AIs do the deep learning. I&nbsp;supervise from the surface.</h3>
+<p align="center"><strong>Five AIs do the deep learning. I&nbsp;supervise from the surface.</strong></p>
 
 <p align="center">I'm Shrek696, a <strong>full-stack subscriber</strong>. My favorite programming language is English.<br>I asked who JSON was. They sent me his file.</p>
+
+<p align="center"><a href="./still.md">View without animation</a></p>
 
 <p><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="art/still/instruments.svg">
