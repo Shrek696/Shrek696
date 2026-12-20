@@ -1,0 +1,8 @@
+{
+  "from": "JSON",
+  "to": "Shrek696",
+  "subject": "Re: Make it better",
+  "expected": "an object",
+  "received": "a string of increasingly vague instructions",
+  "read_by_human": false
+}

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-205 -260 410 300">
+<!-- Management. Coordinates are relative to the waterline. -->
+<defs>
+  <linearGradient id="rubber" x2="0" y2="1">
+    <stop stop-color="#fff998"/><stop offset=".23" stop-color="#ffe242"/>
+    <stop offset=".68" stop-color="#ffb01c"/><stop offset="1" stop-color="#ff6732"/>
+  </linearGradient>
+  <linearGradient id="shell" x1="0" y1="0" x2=".8" y2="1">
+    <stop stop-color="#fffbdc"/><stop offset=".54" stop-color="#fff7df"/>
+    <stop offset=".56" stop-color="#dedaf9"/><stop offset=".89" stop-color="#9393d5"/><stop offset="1" stop-color="#5a67ba"/>
+  </linearGradient>
+  <linearGradient id="glass" x1=".2" y1=".1" x2=".8" y2=".9">
+    <stop stop-color="#4f397f"/><stop offset=".35" stop-color="#191a52"/><stop offset=".7" stop-color="#070f31"/><stop offset="1" stop-color="#05608a"/>
+  </linearGradient>
+  <linearGradient id="punch" x2="0" y2="1">
+    <stop stop-color="#fff197"/><stop offset=".45" stop-color="#ff9741"/><stop offset="1" stop-color="#fb4077"/>
+  </linearGradient>
+</defs>
+<g id="captain" stroke="#0a1034" stroke-width="5">
+  <!-- The inner tube, back edge and far wing -->
+  <path fill="url(#rubber)" d="M-112-45Q-44-99 100-70Q136-62 153-90Q178-59 151-31L70-10Z"/>
+  <path fill="#f37426" stroke="none" d="M102-57q43-2 51-24q-2 31-23 40Z"/>
+  <ellipse cx="9" cy="-41" rx="122" ry="25" fill="#aa431b"/>
+  <!-- Pressure suit and folded legs -->
+  <g transform="rotate(10 42 -121)">
+    <rect x="76" y="-139" width="48" height="90" rx="17" fill="#515ca3"/>
+    <path d="M104-132v62" stroke="#94a7f9" stroke-width="7"/>
+    <path fill="url(#shell)" d="M8-141q-39 16-52 72l-45-24-20 27q24 42 79 48l123-5q26-101-39-114Z"/>
+    <path fill="#ff6c48" d="M-39-94l18 13 12-36 74 9 2 72-95 1Z"/>
+    <path d="M-14-96l-5 12m-5 21 73-3" stroke="#ffb24d" stroke-width="5"/>
+    <rect x="2" y="-100" width="51" height="30" rx="7" fill="#222750" stroke-width="4"/>
+    <path d="M12-88h13m-13 8h6" stroke="#5af8ef" stroke-width="4"/>
+    <circle cx="41" cy="-87" r="4" fill="#fd6963" stroke="none"/>
+    <path fill="url(#shell)" d="M-6-127q-3 15 34 19t57-18l-3-18Z"/>
+    <path d="M-72-75l-11 20m34-15-9 24" fill="none" stroke="#5c5b9c" stroke-width="5"/>
+  </g>
+  <!-- Bubble helmet, ceramic surround, soft sun bounce and isolated earphones -->
+  <g transform="translate(24 -168) rotate(9)">
+    <path d="M59-41l19-37" fill="none" stroke-width="6"/>
+    <path d="M61-42l17-36" fill="none" stroke="#ffe6aa" stroke-width="2"/>
+    <circle cx="79" cy="-80" r="8" fill="#ff6449" stroke-width="4"/>
+    <path fill="url(#shell)" d="M-72-23Q-56-75 7-75Q82-75 87-10Q94 46 38 62Q-5 73-51 49Q-83 32-72-23Z"/>
+    <path fill="none" stroke="#fffef0" stroke-width="7" d="M-44-51Q-14-79 32-66"/>
+    <path fill="none" stroke="#ffae7a" stroke-width="5" d="M41-64Q66-53 72-32"/>
+    <path fill="#35346e" d="M-69-30Q-54-56-2-53Q50-51 51-9Q58 35 15 47Q-31 60-62 39Q-92 17-69-30Z"/>
+    <path fill="url(#glass)" stroke-width="3" d="M-69-22Q-55-49-9-46Q32-45 38-15Q50 29 9 40Q-35 52-59 36Q-86 19-69-22Z"/>
+    <g stroke="none">
+      <path fill="#9379ee" opacity=".34" d="M-65-21Q-49-46 0-40L-24-33Q-55-22-68 1Z"/>
+      <path fill="#ffa987" d="M-61-22Q-46-40-14-40Q-35-35-53-16Q-62-12-61-22"/>
+      <ellipse cx="-63" cy="-7" rx="3" ry="5" fill="#fff3cd"/>
+      <path d="M-36 40q42 5 62-22l-5 14q-21 15-57 8" fill="#23cce5"/>
+    </g>
+    <g class="eyelids" stroke="#78fff5" stroke-width="9">
+      <path d="M-43-3v11M-8-4V7"/>
+    </g>
+    <path d="M-33 16q6 6 13-1" fill="none" stroke="#91fffb" stroke-width="3.3"/>
+    <path d="M28-59q21 4 25 32" stroke="#7477b2" stroke-width="4" fill="none"/>
+    <rect x="46" y="-31" width="44" height="64" rx="17" fill="#43488f"/>
+    <rect x="52" y="-33" width="39" height="63" rx="17" fill="url(#shell)" stroke-width="4"/>
+    <path d="M76-20v37" stroke="#ff8053" stroke-width="13"/>
+    <path d="M76-11v20" stroke="#ffe59b" stroke-width="4"/>
+    <path d="M-14-59h19" stroke="#ea5848" stroke-width="5"/>
+  </g>
+  <!-- A bendy straw, a tiny umbrella and an iced drink -->
+  <g transform="translate(-59 -104) rotate(-8)" stroke-width="3.5">
+    <path d="M-7 0l-17-44" fill="none"/>
+    <path d="M-45-33q7-23 20-20q16-10 29 4Z" fill="#fa5662"/>
+    <path d="M-34-37l7-15 13 9Z" fill="#ffdc8a" stroke="none"/>
+    <path d="M-25-52l-2-5"/>
+    <path fill="none" d="M9-5l12-35 21-1" stroke-width="8"/>
+    <path fill="none" d="M9-5l12-35 21-1" stroke="#ffead5" stroke-width="4"/>
+    <path fill="url(#punch)" d="M-21-19h46l-8 51h-31Z"/>
+    <path d="M-12-11l4 15" fill="none" stroke="#fff3cc" stroke-width="5"/>
+    <rect x="-25" y="-23" width="53" height="9" rx="4" fill="#fff8d7"/>
+    <path fill="url(#shell)" d="M17 7q8-11 14-7 6 5-1 13 13 5 5 17-6 10-25 7-13-3-10-12-10-5-3-11-3-10 12-9Z"/>
+    <path d="M1 14h10M1 24h9" fill="none" stroke-width="2.4"/>
+  </g>
+  <!-- Inflatable duck -->
+  <path fill="url(#rubber)" d="M-121-38C-72-66 26-28 97-54Q150-78 167-48C203 22 71 30-58 20Q-132 15-149-23Z"/>
+  <path fill="#ff7734" stroke="none" d="M-136-25Q-57 15 55 5T169-39C187 31-114 34-136-25"/>
+  <path d="M-79-40Q-22-28 18-34M124-54Q149-61 155-45" fill="none" stroke="#fff495" stroke-width="6"/>
+  <path d="M99-37q30 10 54 1-7 14-34 23" fill="none" stroke="#da741e" stroke-width="3.5"/>
+  <g transform="translate(-112 -74)">
+    <path d="M-22 60Q-44 44-38 20Q-64-25-30-53Q0-77 31-53Q58-33 44 5Q38 21 52 41" fill="url(#rubber)"/>
+    <path fill="#ffab18" stroke="none" d="M-28 25q38 6 68-32q-14 40-12 58q-20 14-46-1Z"/>
+    <path fill="#fff592" stroke="none" d="M-28-47Q-8-69 20-50Q-9-55-28-39Z"/>
+    <path fill="#ff7541" stroke-width="4.3" d="M-28 1Q-41-13-54-6Q-62-1-76-3Q-69 15-56 17Q-36 18-28 1Z"/>
+    <path d="M-74-2Q-53 6-37 1" stroke-width="2.6" fill="none"/>
+    <path d="M-51-27L43-23" stroke-width="7"/>
+    <path d="M-49-26q0 26 19 21 11-2 12-20m5 1Q-9 1 11-4q12-2 15-19" fill="#101437" stroke-width="4"/>
+    <path d="M-38-22l-6 9m47-8-8 12m16-12L4-12" stroke="#6693c8" stroke-width="3"/>
+    <path d="M9 5l8-2" stroke="#fb7952" stroke-width="6"/>
+  </g>
+  <!-- The one arm doing all the supervising -->
+  <g transform="rotate(-13 92 -60)">
+    <path fill="url(#shell)" d="M69-91q12-19 31-6 23 14 13 53l-36 4q-12-25-8-51Z"/>
+    <path d="M80-87q12-13 25 3" fill="none" stroke="#fffde1" stroke-width="5"/>
+    <path d="M74-62l40-5 1 17-39 5Z" fill="#f96b45" stroke-width="4"/>
+    <path fill="url(#shell)" stroke-width="4" d="M79-46Q61-44 58-27q0 8 10 5 4 10 13 5 6 7 15-1 9 4 14-8t0-24Z"/>
+    <path d="M68-23l5-9m8 15 3-12m12 11 2-10" fill="none" stroke-width="3"/>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,783 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="225" viewBox="0 0 1120 225" role="img" aria-labelledby="bottle-title bottle-desc">
+  <title id="bottle-title">Message in a bottle from JSON</title>
+  <desc id="bottle-desc">A cel-shaded deep ocean floor scene inside a rounded frame. On the left, a large glass message bottle with an amber cork and creased paper slip rests nestled in luminous teal sand surrounded by pink coral silhouettes, swaying kelp, aqua light rays, rising bubbles, and a small papaya crab peeking out. On the right in deep navy water, large cream lettering reads: I was in the file the whole time. Signed in warm gold: — JSON.</desc>
+
+  <defs>
+    <clipPath id="poster-clip">
+      <rect x="0" y="0" width="1120" height="225" rx="26" ry="26"/>
+    </clipPath>
+
+    <clipPath id="bottle-inner-clip">
+      <path d="M -112 -43 C -126 -43 -130 -24 -130 0 C -130 24 -126 43 -112 43 L 18 43 C 42 43 56 26 74 17 L 122 17 L 122 -17 L 74 -17 C 56 -26 42 -43 18 -43 Z"/>
+    </clipPath>
+
+    <clipPath id="bottle-body-clip">
+      <path d="M -110 -47 C -128 -47 -134 -27 -134 0 C -134 27 -128 47 -110 47 L 20 47 C 46 47 58 29 76 20 L 124 20 L 124 -20 L 76 -20 C 58 -29 46 -47 20 -47 Z"/>
+    </clipPath>
+
+    <clipPath id="cork-clip">
+      <path d="M 106 -16.5 L 154 -19.5 C 159 -19.5 162 -11 162 0 C 162 11 159 19.5 154 19.5 L 106 16.5 Z"/>
+    </clipPath>
+
+    <!-- Ocean backdrop gradients -->
+    <linearGradient id="sea-bg" x1="0" y1="0" x2="1" y2="0.85">
+      <stop offset="0%" stop-color="#0b4673"/>
+      <stop offset="28%" stop-color="#06285a"/>
+      <stop offset="56%" stop-color="#061b46"/>
+      <stop offset="82%" stop-color="#091338"/>
+      <stop offset="100%" stop-color="#060c24"/>
+    </linearGradient>
+
+    <radialGradient id="sea-bloom" cx="0.26" cy="0.56" r="0.34" fx="0.22" fy="0.44">
+      <stop offset="0%" stop-color="#08d9ef" stop-opacity="0.36"/>
+      <stop offset="42%" stop-color="#08d9ef" stop-opacity="0.14"/>
+      <stop offset="76%" stop-color="#062051" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#062051" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="iris-wash" cx="0.08" cy="0.14" r="0.28">
+      <stop offset="0%" stop-color="#a888ff" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#a888ff" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0b1337" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="note-vignette" cx="0.78" cy="0.50" r="0.42">
+      <stop offset="0%" stop-color="#101c4b" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#080f30" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#060c24" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="ray-grad-a" x1="0" y1="0" x2="0.22" y2="1">
+      <stop offset="0%" stop-color="#67ffe6" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#08d9ef" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#08d9ef" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="ray-grad-b" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0%" stop-color="#fff6db" stop-opacity="0.16"/>
+      <stop offset="35%" stop-color="#67ffe6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#08d9ef" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="ray-grad-c" x1="0" y1="0" x2="0.18" y2="1">
+      <stop offset="0%" stop-color="#a888ff" stop-opacity="0.16"/>
+      <stop offset="48%" stop-color="#08d9ef" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#08d9ef" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Distant seabed ridges -->
+    <linearGradient id="ridge-far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10275e"/>
+      <stop offset="100%" stop-color="#071336"/>
+    </linearGradient>
+
+    <linearGradient id="ridge-mid" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#0c3a63"/>
+      <stop offset="48%" stop-color="#09214c"/>
+      <stop offset="100%" stop-color="#07102c"/>
+    </linearGradient>
+
+    <!-- Luminous teal sand gradients -->
+    <linearGradient id="sand-back" x1="0" y1="0" x2="0.85" y2="0.3">
+      <stop offset="0%" stop-color="#1a7d96"/>
+      <stop offset="28%" stop-color="#0f5675"/>
+      <stop offset="56%" stop-color="#0a2850"/>
+      <stop offset="100%" stop-color="#07102e"/>
+    </linearGradient>
+
+    <linearGradient id="sand-main" x1="0.05" y1="0" x2="0.92" y2="0.45">
+      <stop offset="0%" stop-color="#29aec4"/>
+      <stop offset="22%" stop-color="#16839e"/>
+      <stop offset="44%" stop-color="#0d4e6f"/>
+      <stop offset="68%" stop-color="#092047"/>
+      <stop offset="100%" stop-color="#060f2b"/>
+    </linearGradient>
+
+    <linearGradient id="sand-rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#67ffe6" stop-opacity="0.85"/>
+      <stop offset="35%" stop-color="#08d9ef" stop-opacity="0.62"/>
+      <stop offset="70%" stop-color="#08d9ef" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#08d9ef" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="sand-front" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0%" stop-color="#209cb5"/>
+      <stop offset="42%" stop-color="#105975"/>
+      <stop offset="100%" stop-color="#071d3d"/>
+    </linearGradient>
+
+    <!-- Coral & kelp gradients -->
+    <linearGradient id="kelp-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#24a1b5"/>
+      <stop offset="55%" stop-color="#0d546e"/>
+      <stop offset="100%" stop-color="#081f47"/>
+    </linearGradient>
+
+    <linearGradient id="kelp-iris" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c6be0"/>
+      <stop offset="55%" stop-color="#353178"/>
+      <stop offset="100%" stop-color="#0b1742"/>
+    </linearGradient>
+
+    <linearGradient id="coral-pink-back" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#b83b6a"/>
+      <stop offset="60%" stop-color="#782048"/>
+      <stop offset="100%" stop-color="#2b123a"/>
+    </linearGradient>
+
+    <linearGradient id="coral-pink-front" x1="0.2" y1="0" x2="0.7" y2="1">
+      <stop offset="0%" stop-color="#ff8ea4"/>
+      <stop offset="32%" stop-color="#f05a82"/>
+      <stop offset="72%" stop-color="#b83360"/>
+      <stop offset="100%" stop-color="#5d1b42"/>
+    </linearGradient>
+
+    <linearGradient id="coral-papaya" x1="0.1" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#ffaa7a"/>
+      <stop offset="36%" stop-color="#ff7653"/>
+      <stop offset="78%" stop-color="#bf3c50"/>
+      <stop offset="100%" stop-color="#5c1b3b"/>
+    </linearGradient>
+
+    <!-- Bottle glass gradients -->
+    <linearGradient id="glass-shell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#67ffe6" stop-opacity="0.46"/>
+      <stop offset="16%" stop-color="#08d9ef" stop-opacity="0.26"/>
+      <stop offset="52%" stop-color="#093c69" stop-opacity="0.42"/>
+      <stop offset="82%" stop-color="#084c75" stop-opacity="0.56"/>
+      <stop offset="100%" stop-color="#67ffe6" stop-opacity="0.62"/>
+    </linearGradient>
+
+    <linearGradient id="glass-cavity" x1="0" y1="0" x2="0.95" y2="0.85">
+      <stop offset="0%" stop-color="#0a5a85" stop-opacity="0.65"/>
+      <stop offset="48%" stop-color="#06214d" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#0a3966" stop-opacity="0.70"/>
+    </linearGradient>
+
+    <linearGradient id="glass-front-tint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#67ffe6" stop-opacity="0.24"/>
+      <stop offset="28%" stop-color="#08d9ef" stop-opacity="0.06"/>
+      <stop offset="68%" stop-color="#062051" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#08d9ef" stop-opacity="0.34"/>
+    </linearGradient>
+
+    <linearGradient id="glass-sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff6db" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#67ffe6" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#fff6db" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#67ffe6" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="glass-rim-lip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff6db" stop-opacity="0.92"/>
+      <stop offset="22%" stop-color="#67ffe6" stop-opacity="0.86"/>
+      <stop offset="58%" stop-color="#08d9ef" stop-opacity="0.66"/>
+      <stop offset="86%" stop-color="#0b4673" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#67ffe6" stop-opacity="0.78"/>
+    </linearGradient>
+
+    <!-- Amber cork gradients -->
+    <linearGradient id="cork-outer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffda56"/>
+      <stop offset="20%" stop-color="#eda048"/>
+      <stop offset="55%" stop-color="#c96f2e"/>
+      <stop offset="84%" stop-color="#8c421d"/>
+      <stop offset="100%" stop-color="#5e2912"/>
+    </linearGradient>
+
+    <linearGradient id="cork-inner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9e7f5a"/>
+      <stop offset="45%" stop-color="#6b4432"/>
+      <stop offset="100%" stop-color="#2e2a45"/>
+    </linearGradient>
+
+    <linearGradient id="cork-face" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe580"/>
+      <stop offset="50%" stop-color="#df9342"/>
+      <stop offset="100%" stop-color="#9e4e21"/>
+    </linearGradient>
+
+    <!-- Paper slip gradients -->
+    <linearGradient id="paper-top" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#fff8e3"/>
+      <stop offset="58%" stop-color="#f2e2bc"/>
+      <stop offset="100%" stop-color="#d7c090"/>
+    </linearGradient>
+
+    <linearGradient id="paper-fold" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#dcc597"/>
+      <stop offset="65%" stop-color="#bfa371"/>
+      <stop offset="100%" stop-color="#9c8052"/>
+    </linearGradient>
+
+    <linearGradient id="paper-curl" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#8c7146"/>
+      <stop offset="45%" stop-color="#c2a777"/>
+      <stop offset="100%" stop-color="#f5e6c4"/>
+    </linearGradient>
+
+    <!-- Crab gradients -->
+    <linearGradient id="crab-shell" x1="0.25" y1="0" x2="0.7" y2="1">
+      <stop offset="0%" stop-color="#ffaa70"/>
+      <stop offset="30%" stop-color="#ff7653"/>
+      <stop offset="76%" stop-color="#d64642"/>
+      <stop offset="100%" stop-color="#8f2440"/>
+    </linearGradient>
+
+    <linearGradient id="crab-claw" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#ffda56"/>
+      <stop offset="22%" stop-color="#ff8d5c"/>
+      <stop offset="68%" stop-color="#f05a46"/>
+      <stop offset="100%" stop-color="#9c293c"/>
+    </linearGradient>
+
+    <!-- Border & accent gradients -->
+    <linearGradient id="inner-frame" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#67ffe6" stop-opacity="0.32"/>
+      <stop offset="42%" stop-color="#08d9ef" stop-opacity="0.20"/>
+      <stop offset="72%" stop-color="#a888ff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffda56" stop-opacity="0.28"/>
+    </linearGradient>
+
+    <linearGradient id="bubble-fill" x1="0.2" y1="0.15" x2="0.85" y2="0.9">
+      <stop offset="0%" stop-color="#fff6db" stop-opacity="0.45"/>
+      <stop offset="35%" stop-color="#67ffe6" stop-opacity="0.18"/>
+      <stop offset="78%" stop-color="#08d9ef" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#a888ff" stop-opacity="0.28"/>
+    </linearGradient>
+
+    <radialGradient id="caustic-sand-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#67ffe6" stop-opacity="0.48"/>
+      <stop offset="55%" stop-color="#08d9ef" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#08d9ef" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="sig-rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#67ffe6" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#ffda56" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#ffda56" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .note-text {
+      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
+      font-weight: 700;
+    }
+    .note-sig {
+      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
+      font-weight: 700;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .ray-a {
+        animation: rayBreatheA 12s ease-in-out infinite;
+        transform-origin: 180px 0px;
+      }
+      .ray-b {
+        animation: rayBreatheB 12s ease-in-out infinite;
+        transform-origin: 310px 0px;
+      }
+      .kelp-1 {
+        animation: kelpSwayA 12s ease-in-out infinite;
+        transform-origin: 60px 206px;
+      }
+      .kelp-2 {
+        animation: kelpSwayB 6s ease-in-out infinite;
+        transform-origin: 90px 202px;
+      }
+      .kelp-3 {
+        animation: kelpSwayA 12s ease-in-out -4s infinite;
+        transform-origin: 118px 192px;
+      }
+      .bubble-a {
+        animation: bubbleFloatA 6s ease-in-out infinite;
+      }
+      .bubble-b {
+        animation: bubbleFloatB 12s ease-in-out infinite;
+      }
+      .bubble-c {
+        animation: bubbleFloatC 4s ease-in-out infinite;
+      }
+      .crab-wave {
+        animation: clawWave 6s ease-in-out infinite;
+        transform-origin: 422px 168px;
+      }
+      .crab-lid {
+        animation: eyeBlink 12s ease-in-out infinite;
+        transform-origin: 398px 136px;
+      }
+      .mote-a {
+        animation: motePulse 4s ease-in-out infinite;
+      }
+      .mote-b {
+        animation: motePulse 6s ease-in-out -2s infinite;
+      }
+      .mote-c {
+        animation: motePulse 12s ease-in-out -5s infinite;
+      }
+      .caustic-patch {
+        animation: causticShimmer 12s ease-in-out infinite;
+      }
+      .bottle-sheen {
+        animation: sheenSweep 12s ease-in-out infinite;
+      }
+    }
+
+    @keyframes rayBreatheA {
+      0%, 100% { opacity: 0.92; transform: rotate(0deg); }
+      50% { opacity: 0.56; transform: rotate(1.4deg); }
+    }
+    @keyframes rayBreatheB {
+      0%, 100% { opacity: 0.72; transform: rotate(0deg); }
+      45% { opacity: 1; transform: rotate(-1.2deg); }
+      80% { opacity: 0.62; transform: rotate(0.6deg); }
+    }
+    @keyframes kelpSwayA {
+      0%, 100% { transform: rotate(0deg); }
+      35% { transform: rotate(3.2deg); }
+      72% { transform: rotate(-2.4deg); }
+    }
+    @keyframes kelpSwayB {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(-3.5deg); }
+    }
+    @keyframes bubbleFloatA {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.96; }
+      50% { transform: translate(4px, -7px); opacity: 0.74; }
+    }
+    @keyframes bubbleFloatB {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.92; }
+      33% { transform: translate(-3px, -5px); opacity: 1; }
+      66% { transform: translate(3px, -9px); opacity: 0.7; }
+    }
+    @keyframes bubbleFloatC {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.88; }
+      50% { transform: translate(-2px, -5px); opacity: 1; }
+    }
+    @keyframes clawWave {
+      0%, 100% { transform: rotate(0deg); }
+      20% { transform: rotate(-11deg); }
+      34% { transform: rotate(2deg); }
+      48% { transform: rotate(-9deg); }
+      64% { transform: rotate(0deg); }
+    }
+    @keyframes eyeBlink {
+      0%, 38%, 44%, 84%, 90%, 100% { opacity: 0; }
+      40%, 42%, 86%, 88% { opacity: 1; }
+    }
+    @keyframes motePulse {
+      0%, 100% { opacity: 0.75; }
+      50% { opacity: 0.28; }
+    }
+    @keyframes causticShimmer {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    @keyframes sheenSweep {
+      0%, 100% { transform: translateX(0px); opacity: 0.55; }
+      50% { transform: translateX(26px); opacity: 0.92; }
+    }
+  </style>
+
+  <g clip-path="url(#poster-clip)">
+    <!-- LAYER 1: Deep Navy Ocean Backdrop & Ambient Light -->
+    <rect x="0" y="0" width="1120" height="225" fill="url(#sea-bg)"/>
+    <rect x="0" y="0" width="1120" height="225" fill="url(#sea-bloom)"/>
+    <rect x="0" y="0" width="1120" height="225" fill="url(#iris-wash)"/>
+    <rect x="0" y="0" width="1120" height="225" fill="url(#note-vignette)"/>
+
+    <!-- Subtle distant seabed seamount silhouettes -->
+    <path d="M 0 148 Q 74 128 158 142 Q 252 158 346 130 Q 436 104 514 146 Q 584 182 690 198 L 1120 208 L 1120 225 L 0 225 Z" fill="url(#ridge-far)" opacity="0.72"/>
+    <path d="M 0 162 Q 98 144 192 156 Q 290 168 386 144 Q 466 125 538 164 Q 608 202 740 212 L 1120 216 L 1120 225 L 0 225 Z" fill="url(#ridge-mid)" opacity="0.78"/>
+
+    <!-- LAYER 2: Serene Diagonal Caustic Light Rays (left side only, clear behind text) -->
+    <g class="ray-a">
+      <polygon points="74,-10 156,-10 296,210 168,210" fill="url(#ray-grad-a)"/>
+      <polygon points="184,-10 232,-10 388,205 318,205" fill="url(#ray-grad-b)"/>
+    </g>
+    <g class="ray-b">
+      <polygon points="10,-10 68,-10 162,190 74,190" fill="url(#ray-grad-c)"/>
+      <polygon points="274,-10 332,-10 492,194 422,194" fill="url(#ray-grad-a)" opacity="0.78"/>
+      <polygon points="362,-10 398,-10 544,175 498,175" fill="url(#ray-grad-c)" opacity="0.52"/>
+    </g>
+
+    <!-- LAYER 3: Background Kelp & Distant Coral Silhouettes -->
+    <g class="kelp-1">
+      <path d="M 58 208 C 44 176 74 148 54 114 C 38 86 58 58 46 30 C 62 46 72 78 66 112 C 60 144 76 172 68 208 Z" fill="url(#kelp-iris)" stroke="#080f30" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M 54 114 C 42 104 34 90 36 74 C 46 84 54 96 56 108" fill="#5e52b8" opacity="0.55"/>
+    </g>
+    <g class="kelp-2">
+      <path d="M 90 202 C 102 170 76 140 94 106 C 108 80 94 56 108 36 C 98 64 118 86 102 118 C 90 142 108 174 98 202 Z" fill="url(#kelp-grad)" stroke="#080f30" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+    <g class="kelp-3">
+      <path d="M 118 190 C 110 166 128 144 120 120 C 115 104 124 92 132 84 C 130 100 132 114 128 128 C 124 146 130 168 124 190 Z" fill="url(#kelp-grad)" opacity="0.88" stroke="#080f30" stroke-width="1.8" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Distant plum-pink sea fan behind neck/crab transition -->
+    <g opacity="0.62">
+      <path d="M 468 198 C 466 178 462 158 452 142 C 446 132 454 124 460 134 C 466 144 469 156 472 166 C 474 148 474 126 480 112 C 483 103 492 106 488 117 C 484 128 482 146 480 162 C 486 150 494 136 502 128 C 508 122 514 129 508 137 C 498 150 490 164 484 176 C 492 168 502 160 510 158 C 516 156 518 164 510 169 C 498 176 488 186 482 198 Z" fill="url(#coral-pink-back)" stroke="#080f30" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Soft back pink coral tuft left of bottle -->
+    <path d="M 102 190 C 98 172 90 156 78 144 C 71 137 78 128 86 136 C 95 145 100 156 104 166 C 103 148 106 130 114 116 C 118 108 128 112 123 122 C 117 134 114 150 114 164 C 122 152 132 140 140 136 C 147 133 150 141 143 148 C 132 158 123 172 119 190 Z" fill="url(#coral-pink-back)" stroke="#080f30" stroke-width="2.2" stroke-linejoin="round" opacity="0.88"/>
+
+    <!-- LAYER 4: Luminous Teal Sand Dunes -->
+    <!-- Back sand ridge -->
+    <path d="M 0 172 Q 112 152 238 168 Q 348 182 446 164 Q 528 150 618 188 Q 702 214 1120 212 L 1120 225 L 0 225 Z" fill="url(#sand-back)" stroke="#080f30" stroke-width="2.2"/>
+    <path d="M 0 173 Q 112 153 238 169 Q 348 183 446 165 Q 522 152 606 184" fill="none" stroke="url(#sand-rim)" stroke-width="2.4" opacity="0.62"/>
+
+    <!-- Main luminous sand dune -->
+    <path d="M 0 184 Q 102 164 218 178 Q 316 190 412 174 Q 492 162 562 194 Q 634 220 1120 218 L 1120 225 L 0 225 Z" fill="url(#sand-main)" stroke="#080f30" stroke-width="2.4"/>
+    <path d="M 6 184 Q 102 165 218 179 Q 316 191 412 175 Q 486 163 552 190" fill="none" stroke="url(#sand-rim)" stroke-width="3"/>
+
+    <!-- Cel-shaded sand ripples & sunlit luminous crest -->
+    <g opacity="0.62">
+      <path d="M 88 190 Q 134 182 184 188" fill="none" stroke="#67ffe6" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 104 202 Q 154 196 208 202" fill="none" stroke="#08d9ef" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+      <path d="M 332 194 Q 380 184 434 186" fill="none" stroke="#67ffe6" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 358 206 Q 418 196 474 204" fill="none" stroke="#08d9ef" stroke-width="1.8" stroke-linecap="round" opacity="0.6"/>
+      <path d="M 458 192 Q 496 188 532 198" fill="none" stroke="#08d9ef" stroke-width="1.6" stroke-linecap="round" opacity="0.4"/>
+    </g>
+
+    <!-- Dancing caustic patch on luminous sand -->
+    <g class="caustic-patch">
+      <ellipse cx="148" cy="186" rx="44" ry="8" fill="url(#caustic-sand-glow)"/>
+      <ellipse cx="366" cy="186" rx="52" ry="9" fill="url(#caustic-sand-glow)" opacity="0.8"/>
+    </g>
+
+    <!-- Delicate pebbles & tiny glowing spiral shell on left sand -->
+    <g>
+      <ellipse cx="122" cy="197" rx="10" ry="5" fill="#0e4f6e" stroke="#080f30" stroke-width="1.8"/>
+      <path d="M 116 194 Q 122 191 128 194" fill="none" stroke="#67ffe6" stroke-width="1.4" stroke-linecap="round" opacity="0.72"/>
+      <ellipse cx="136" cy="201" rx="5.5" ry="3" fill="#187792" stroke="#080f30" stroke-width="1.5"/>
+      <!-- Tiny aqua-cream shell -->
+      <path d="M 102 183 C 96 177 98 168 106 167 C 113 166 119 172 118 179 C 114 183 106 185 102 183 Z" fill="#fff6db" stroke="#080f30" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 104 176 C 104 172 108 170 111 172 C 114 174 113 178 109 179" fill="none" stroke="#08d9ef" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M 101 180 Q 108 182 116 178" fill="none" stroke="#a888ff" stroke-width="1.2" opacity="0.7"/>
+      <!-- Right-side pebble -->
+      <ellipse cx="472" cy="208" rx="7" ry="3.5" fill="#0c3c5c" stroke="#080f30" stroke-width="1.5"/>
+    </g>
+
+    <!-- LAYER 5: Contact Shadow & Glass Caustic Cast Under Bottle -->
+    <ellipse cx="268" cy="186" rx="126" ry="15" transform="rotate(-11 268 186)" fill="#080f30" opacity="0.58"/>
+    <ellipse cx="262" cy="188" rx="92" ry="8" transform="rotate(-11 262 188)" fill="#08d9ef" opacity="0.22"/>
+    <ellipse cx="250" cy="189" rx="48" ry="4.5" transform="rotate(-11 250 189)" fill="#67ffe6" opacity="0.34"/>
+
+    <!-- LAYER 6: HERO GLASS MESSAGE BOTTLE (large, crisp, cel-shaded 2.5D) -->
+    <g id="message-bottle" transform="translate(274, 122) rotate(-11)">
+      <!-- Back outer glass body fill -->
+      <path d="M -110 -47 C -128 -47 -134 -27 -134 0 C -134 27 -128 47 -110 47 L 20 47 C 46 47 58 29 76 20 L 124 20 L 124 -20 L 76 -20 C 58 -29 46 -47 20 -47 Z" fill="url(#glass-shell)"/>
+
+      <!-- Deep translucent inner cavity -->
+      <path d="M -112 -43 C -126 -43 -130 -24 -130 0 C -130 24 -126 43 -112 43 L 18 43 C 42 43 56 26 74 17 L 122 17 L 122 -17 L 74 -17 C 56 -26 42 -43 18 -43 Z" fill="url(#glass-cavity)"/>
+
+      <!-- Glass interior details clipped inside cavity -->
+      <g clip-path="url(#bottle-inner-clip)">
+        <!-- Thick curved heel / punt glass dimple on left base -->
+        <path d="M -134 -48 L -98 -48 C -114 -32 -116 32 -98 48 L -134 48 Z" fill="#073b61" opacity="0.86"/>
+        <path d="M -114 -40 C -123 -20 -123 20 -114 40 C -106 32 -102 16 -102 0 C -102 -16 -106 -32 -114 -40 Z" fill="#0a5882" opacity="0.65"/>
+        <path d="M -108 -34 C -115 -16 -115 16 -108 34" fill="none" stroke="#67ffe6" stroke-width="2.4" stroke-linecap="round" opacity="0.72"/>
+        <path d="M -121 -30 C -127 -14 -127 14 -121 30" fill="none" stroke="#08d9ef" stroke-width="1.8" stroke-linecap="round" opacity="0.48"/>
+
+        <!-- Subtle deep navy shadow band along lower interior wall -->
+        <path d="M -128 24 C -68 32 10 30 74 14 L 124 14 L 124 44 L -128 46 Z" fill="#08153b" opacity="0.52"/>
+
+        <!-- Faint internal turquoise water-line reflection near base -->
+        <path d="M -104 31 Q -38 38 22 31 Q 44 28 60 20" fill="none" stroke="#67ffe6" stroke-width="2" stroke-linecap="round" opacity="0.42"/>
+
+        <!-- Interior half of the amber cork seen behind glass neck -->
+        <g opacity="0.92">
+          <path d="M 102 -15 L 125 -16 L 125 16 L 102 15 Z" fill="url(#cork-inner)" stroke="#080f30" stroke-width="1.6"/>
+          <path d="M 102 -15 C 99 -8 99 8 102 15" fill="none" stroke="#d9a15a" stroke-width="1.2" opacity="0.65"/>
+          <ellipse cx="109" cy="-4" rx="2.4" ry="1.4" fill="#3a2020" opacity="0.65"/>
+          <ellipse cx="115" cy="5" rx="3" ry="1.3" fill="#2e1818" opacity="0.62"/>
+          <ellipse cx="107" cy="9" rx="1.8" ry="1" fill="#3a2020" opacity="0.55"/>
+        </g>
+
+        <!-- CREASED PAPER SLIP curled inside bottle -->
+        <g id="paper-slip" transform="translate(-32, 3) rotate(5)">
+          <!-- Soft shadow cast onto lower interior glass -->
+          <path d="M -64 16 C -30 22 14 20 52 14 L 46 26 C 8 30 -34 29 -62 22 Z" fill="#061233" opacity="0.56"/>
+
+          <!-- Left back rolled curl tube -->
+          <path d="M -66 -12 C -74 -12 -78 -3 -77 7 C -76 16 -70 21 -61 20 L -48 18 L -52 -14 Z" fill="url(#paper-curl)" stroke="#080f30" stroke-width="2.1" stroke-linejoin="round"/>
+          <path d="M -68 -8 C -72 -2 -72 8 -66 15" fill="none" stroke="#5c4324" stroke-width="1.6" stroke-linecap="round"/>
+
+          <!-- Right dog-eared folded back flap -->
+          <path d="M 28 -18 L 54 -12 L 46 12 L 22 8 Z" fill="url(#paper-fold)" stroke="#080f30" stroke-width="2" stroke-linejoin="round"/>
+
+          <!-- Lower accordion crease panel -->
+          <path d="M -56 17 L -24 21 L 12 15 L 44 19 L 48 0 L 14 -2 L -20 4 L -54 1 Z" fill="url(#paper-fold)" stroke="#080f30" stroke-width="2" stroke-linejoin="round"/>
+
+          <!-- Main upper sunlit parchment face -->
+          <path d="M -58 -15 C -34 -18 -14 -22 10 -19 C 28 -17 44 -14 52 -6 L 47 11 C 34 3 16 1 2 6 C -14 11 -36 14 -56 9 Z" fill="url(#paper-top)" stroke="#080f30" stroke-width="2.1" stroke-linejoin="round"/>
+
+          <!-- Crisp diagonal crease lines & bright ridge highlights -->
+          <path d="M -22 -19 L -18 11" fill="none" stroke="#9e8253" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M -20 -19 L -16 11" fill="none" stroke="#fffaf0" stroke-width="1.2" stroke-linecap="round" opacity="0.85"/>
+          <path d="M 14 -18 L 10 4" fill="none" stroke="#9e8253" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M 16 -18 L 12 4" fill="none" stroke="#fffaf0" stroke-width="1.2" stroke-linecap="round" opacity="0.85"/>
+          <path d="M 32 -14 L 26 2" fill="none" stroke="#b0915e" stroke-width="1.1" stroke-linecap="round" opacity="0.72"/>
+
+          <!-- Subtle abstract ink suggestion strokes (not readable text) -->
+          <g fill="none" stroke="#6b5030" stroke-width="1.5" stroke-linecap="round" opacity="0.52">
+            <path d="M -46 -8 Q -35 -10 -26 -8"/>
+            <path d="M -45 -1 Q -32 -3 -24 -1"/>
+            <path d="M -11 -10 Q -2 -12 8 -9"/>
+            <path d="M -12 -3 Q -3 -5 5 -2"/>
+            <path d="M 20 -6 Q 29 -7 38 -3"/>
+          </g>
+
+          <!-- Delicate top paper sheen -->
+          <path d="M -52 -13 C -32 -16 -14 -18 6 -16" fill="none" stroke="#fffdf5" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/>
+          <!-- Small folded upper-right dog-ear highlight -->
+          <path d="M 41 -13 L 52 -6 L 44 -4 Z" fill="#e5d0a1" stroke="#080f30" stroke-width="1.3" stroke-linejoin="round"/>
+        </g>
+
+        <!-- Translucent front glass refraction tint over paper slip -->
+        <rect x="-136" y="-50" width="268" height="100" fill="url(#glass-front-tint)"/>
+
+        <!-- Animated delicate glass sheen sweep -->
+        <g class="bottle-sheen">
+          <polygon points="-84,-52 -42,-52 -10,52 -52,52" fill="url(#glass-sheen)"/>
+        </g>
+
+        <!-- Bottom sand-bounce aqua light hugging inner bottle floor -->
+        <path d="M -104 39 L 18 39 C 40 39 54 24 72 15 L 116 15" fill="none" stroke="#67ffe6" stroke-width="4.2" stroke-linecap="round" opacity="0.52"/>
+        <path d="M -98 35 L 18 35 C 36 35 48 24 66 15" fill="none" stroke="#08d9ef" stroke-width="2" stroke-linecap="round" opacity="0.48"/>
+
+        <!-- Inner upper glass wall bevel -->
+        <path d="M -104 -39 L 18 -39 C 40 -39 54 -24 72 -15 L 116 -15" fill="none" stroke="#fff6db" stroke-width="3" stroke-linecap="round" opacity="0.48"/>
+        <path d="M -102 -36 L 16 -36 C 36 -36 50 -23 68 -14" fill="none" stroke="#67ffe6" stroke-width="2" stroke-linecap="round" opacity="0.56"/>
+
+        <!-- Crisp cel-shaded specular glass streaks -->
+        <path d="M -96 -28 L 10 -28 C 28 -28 40 -19 52 -13" fill="none" stroke="#fff6db" stroke-width="5.2" stroke-linecap="round" opacity="0.82"/>
+        <path d="M 60 -10 L 68 -7" fill="none" stroke="#fff6db" stroke-width="4.5" stroke-linecap="round" opacity="0.88"/>
+        <path d="M -108 -18 C -114 -12 -116 -4 -116 2" fill="none" stroke="#fff6db" stroke-width="3.6" stroke-linecap="round" opacity="0.72"/>
+        <path d="M -86 30 L -34 30" fill="none" stroke="#fff6db" stroke-width="2.6" stroke-linecap="round" opacity="0.58"/>
+        <path d="M 16 28 C 34 25 46 18 56 11" fill="none" stroke="#67ffe6" stroke-width="3" stroke-linecap="round" opacity="0.62"/>
+        <circle cx="-111" cy="14" r="2.6" fill="#fff6db" opacity="0.75"/>
+        <path d="M 80 -10 L 106 -10" fill="none" stroke="#fff6db" stroke-width="2.8" stroke-linecap="round" opacity="0.76"/>
+      </g>
+
+      <!-- Main bold cel-shaded bottle outline -->
+      <path d="M -110 -47 C -128 -47 -134 -27 -134 0 C -134 27 -128 47 -110 47 L 20 47 C 46 47 58 29 76 20 L 124 20 L 124 -20 L 76 -20 C 58 -29 46 -47 20 -47 Z" fill="none" stroke="#080f30" stroke-width="3.4" stroke-linejoin="round"/>
+
+      <!-- Delicate warm twine loop wrapped around neck -->
+      <path d="M 84 -20 C 81 -6 81 6 84 20" fill="none" stroke="#080f30" stroke-width="5.2" stroke-linecap="round"/>
+      <path d="M 84 -20 C 81 -6 81 6 84 20" fill="none" stroke="#b5703a" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M 90 -20 C 87 -6 87 6 90 20" fill="none" stroke="#080f30" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 90 -20 C 87 -6 87 6 90 20" fill="none" stroke="#d9924d" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M 89 16 C 92 22 90 26 94 29" fill="none" stroke="#080f30" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M 89 16 C 92 22 90 26 94 29" fill="none" stroke="#d9924c" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M 86 16 C 84 22 80 24 77 27" fill="none" stroke="#080f30" stroke-width="3.4" stroke-linecap="round"/>
+      <path d="M 86 16 C 84 22 80 24 77 27" fill="none" stroke="#b87035" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="88" cy="14" r="2.7" fill="#ffda56" stroke="#080f30" stroke-width="1.4"/>
+
+      <!-- AMBER CORK STOPPER protruding out right lip -->
+      <g id="amber-cork">
+        <path d="M 118 -16.5 L 154 -19.5 C 159 -19.5 162 -11 162 0 C 162 11 159 19.5 154 19.5 L 118 16.5 Z" fill="url(#cork-outer)" stroke="#080f30" stroke-width="3" stroke-linejoin="round"/>
+        <!-- Faceted cork pores & texture flecks -->
+        <g clip-path="url(#cork-clip)">
+          <path d="M 122 -14 L 156 -16.5" stroke="#fff6db" stroke-width="2.4" stroke-linecap="round" opacity="0.62"/>
+          <path d="M 124 10 L 156 12" stroke="#4f200d" stroke-width="3" stroke-linecap="round" opacity="0.48"/>
+          <ellipse cx="132" cy="-7" rx="3.4" ry="1.6" fill="#7c3818" opacity="0.68"/>
+          <ellipse cx="143" cy="-2" rx="2.6" ry="1.4" fill="#6b2c12" opacity="0.62"/>
+          <ellipse cx="136" cy="5" rx="4" ry="1.7" fill="#6b2c12" opacity="0.66"/>
+          <ellipse cx="148" cy="8" rx="2.8" ry="1.4" fill="#4f200d" opacity="0.7"/>
+          <ellipse cx="129" cy="11" rx="2.4" ry="1.2" fill="#4f200d" opacity="0.62"/>
+          <circle cx="140" cy="-11" r="1.4" fill="#ffda56" opacity="0.72"/>
+          <circle cx="147" cy="2" r="1.3" fill="#ffda56" opacity="0.58"/>
+          <ellipse cx="133" cy="1" rx="1.6" ry="0.9" fill="#8f431d" opacity="0.55"/>
+          <ellipse cx="150" cy="-9" rx="2" ry="1" fill="#7c3818" opacity="0.58"/>
+        </g>
+        <!-- Angled oval end face of cork -->
+        <ellipse cx="155" cy="0" rx="6.2" ry="18.6" fill="url(#cork-face)" stroke="#080f30" stroke-width="2.8"/>
+        <ellipse cx="155.4" cy="0" rx="3.4" ry="11.5" fill="none" stroke="#9e4d20" stroke-width="1.2" opacity="0.52"/>
+        <ellipse cx="154" cy="-6" rx="1.5" ry="4" fill="#fff6db" opacity="0.58"/>
+        <circle cx="156.5" cy="6" r="1.4" fill="#6b2c12" opacity="0.58"/>
+      </g>
+
+      <!-- Chunky rounded glass collar lip ring over cork base -->
+      <rect x="115" y="-24" width="12.5" height="48" rx="6" ry="6" fill="url(#glass-rim-lip)" stroke="#080f30" stroke-width="3.2"/>
+      <path d="M 119.5 -18 L 119.5 -5" fill="none" stroke="#fff6db" stroke-width="3" stroke-linecap="round" opacity="0.92"/>
+      <path d="M 119.5 6 L 119.5 16" fill="none" stroke="#67ffe6" stroke-width="2.2" stroke-linecap="round" opacity="0.72"/>
+      <!-- Secondary glass lip flange -->
+      <rect x="108" y="-21.5" width="7" height="43" rx="3.2" ry="3.2" fill="#0c6e91" fill-opacity="0.78" stroke="#080f30" stroke-width="2.2"/>
+      <path d="M 111 -16 L 111 -6" fill="none" stroke="#67ffe6" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
+    </g>
+
+    <!-- Foreground sand crest seamlessly cradling lower bottle base -->
+    <path d="M 0 225 L 0 208 Q 88 196 162 192 Q 222 187 284 196 Q 326 202 362 214 Q 388 223 414 225 Z" fill="url(#sand-front)"/>
+    <path d="M 68 201 Q 124 194 166 192 Q 222 187 284 196 Q 322 201 354 211" fill="none" stroke="url(#sand-rim)" stroke-width="2.4" stroke-linecap="round" opacity="0.78"/>
+    <polygon points="326,208 334,204 340,209 331,213" fill="#67ffe6" stroke="#080f30" stroke-width="1.4" opacity="0.82"/>
+
+    <!-- LAYER 7: ADORABLE CRAB PEEKING OUT beside the bottle neck on luminous sand -->
+    <g id="peeking-crab" transform="translate(10, 2)">
+      <!-- Contact shadow under crab -->
+      <ellipse cx="402" cy="188" rx="34" ry="7" fill="#080f30" opacity="0.62"/>
+
+      <!-- Left legs gripping the sand (outer ink + inner papaya cel-shaded limbs) -->
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 378 171 L 366 177 L 360 186" stroke="#080f30" stroke-width="7.2"/>
+        <path d="M 380 175 L 368 183 L 365 191" stroke="#080f30" stroke-width="6.8"/>
+        <path d="M 384 179 L 376 187 L 374 194" stroke="#080f30" stroke-width="6.4"/>
+        <path d="M 378 171 L 366 177 L 360 186" stroke="#e04f46" stroke-width="3.2"/>
+        <path d="M 380 175 L 368 183 L 365 191" stroke="#d44242" stroke-width="2.9"/>
+        <path d="M 384 179 L 376 187 L 374 194" stroke="#c93940" stroke-width="2.6"/>
+      </g>
+      <!-- Right legs gripping the sand -->
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 424 172 L 436 178 L 442 187" stroke="#080f30" stroke-width="7.2"/>
+        <path d="M 422 177 L 433 184 L 437 192" stroke="#080f30" stroke-width="6.8"/>
+        <path d="M 418 181 L 426 188 L 429 194" stroke="#080f30" stroke-width="6.4"/>
+        <path d="M 424 172 L 436 178 L 442 187" stroke="#e04f46" stroke-width="3.2"/>
+        <path d="M 422 177 L 433 184 L 437 192" stroke="#d44242" stroke-width="2.9"/>
+        <path d="M 418 181 L 426 188 L 429 194" stroke="#c93940" stroke-width="2.6"/>
+      </g>
+
+      <!-- Left shy pincer tucked gently toward the bottle neck -->
+      <g>
+        <path d="M 382 168 L 368 160 L 363 149" fill="none" stroke="#080f30" stroke-width="10.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 382 168 L 368 160 L 363 149" fill="none" stroke="#f05a46" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 365 152 C 355 151 350 142 356 135 C 361 130 367 134 366 141 C 369 135 375 135 376 142 C 377 148 372 153 365 152 Z" fill="url(#crab-claw)" stroke="#080f30" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M 358 139 C 359 136 362 135 364 137" fill="none" stroke="#fff6db" stroke-width="1.8" stroke-linecap="round" opacity="0.82"/>
+      </g>
+
+      <!-- Right pincer raised in a shy friendly wave (gently animated!) -->
+      <g class="crab-wave">
+        <path d="M 422 168 L 437 161 L 446 150" fill="none" stroke="#080f30" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 422 168 L 437 161 L 446 150" fill="none" stroke="#f05a46" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 443 153 C 436 150 434 140 441 136 C 446 133 451 138 449 144 C 454 138 461 139 460 146 C 459 153 451 157 443 153 Z" fill="url(#crab-claw)" stroke="#080f30" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M 441 140 C 443 138 446 138 447 140" fill="none" stroke="#fff6db" stroke-width="1.8" stroke-linecap="round" opacity="0.84"/>
+      </g>
+
+      <!-- Eye stalks (clean outer navy ink + papaya core) -->
+      <path d="M 392 155 L 389 142" fill="none" stroke="#080f30" stroke-width="9.4" stroke-linecap="round"/>
+      <path d="M 392 155 L 389 142" fill="none" stroke="#ff7653" stroke-width="4.6" stroke-linecap="round"/>
+      <path d="M 412 154 L 415 141" fill="none" stroke="#080f30" stroke-width="9.4" stroke-linecap="round"/>
+      <path d="M 412 154 L 415 141" fill="none" stroke="#ff7653" stroke-width="4.6" stroke-linecap="round"/>
+
+      <!-- Cute plump rounded carapace shell -->
+      <path d="M 374 170 C 374 154 387 147 402 147 C 417 147 430 154 430 170 C 430 181 418 186 402 186 C 386 186 374 181 374 170 Z" fill="url(#crab-shell)" stroke="#080f30" stroke-width="2.8"/>
+      <!-- Warm sunlit top rim & specular dot -->
+      <path d="M 384 155 C 392 150 410 150 419 155" fill="none" stroke="#ffda56" stroke-width="3" stroke-linecap="round" opacity="0.72"/>
+      <ellipse cx="390" cy="158" rx="4.5" ry="2.2" transform="rotate(-18 390 158)" fill="#fff6db" opacity="0.58"/>
+      <!-- Cute subtle underside highlight & rosy cheeks -->
+      <path d="M 384 177 C 394 182 410 182 420 177" fill="none" stroke="#ffaa7a" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+      <ellipse cx="385" cy="168" rx="4.8" ry="2.6" fill="#ff9bb5" opacity="0.78"/>
+      <ellipse cx="419" cy="168" rx="4.8" ry="2.6" fill="#ff9bb5" opacity="0.78"/>
+      <!-- Shy happy smile -->
+      <path d="M 397 171 Q 402 175 407 171" fill="none" stroke="#080f30" stroke-width="2.2" stroke-linecap="round"/>
+
+      <!-- Big glossy expressive eyes gazing slightly up-right toward the JSON note -->
+      <g>
+        <circle cx="389" cy="138" r="8.2" fill="#fff6db" stroke="#080f30" stroke-width="2.4"/>
+        <circle cx="391.2" cy="136.6" r="5" fill="#080f30"/>
+        <circle cx="392.8" cy="134.8" r="2" fill="#fff6db"/>
+        <circle cx="389.6" cy="138.8" r="1" fill="#67ffe6" opacity="0.88"/>
+
+        <circle cx="415" cy="137" r="8.2" fill="#fff6db" stroke="#080f30" stroke-width="2.4"/>
+        <circle cx="417.2" cy="135.6" r="5" fill="#080f30"/>
+        <circle cx="418.8" cy="133.8" r="2" fill="#fff6db"/>
+        <circle cx="415.6" cy="137.8" r="1" fill="#67ffe6" opacity="0.88"/>
+      </g>
+
+      <!-- Gentle blinking eyelids (hidden at rest / frame 0!) -->
+      <g class="crab-lid" opacity="0">
+        <circle cx="389" cy="138" r="7.4" fill="#ff7653"/>
+        <path d="M 382 138.5 Q 389 142 396 138.5" fill="none" stroke="#080f30" stroke-width="2.2" stroke-linecap="round"/>
+        <circle cx="415" cy="137" r="7.4" fill="#ff7653"/>
+        <path d="M 408 137.5 Q 415 141 422 137.5" fill="none" stroke="#080f30" stroke-width="2.2" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- LAYER 8: Foreground Pink Coral Silhouettes, Bubbles & Motes -->
+    <!-- Hero Left Pink Branching Coral Silhouette framing the scene -->
+    <g id="pink-coral-left">
+      <path d="M -8 228 L -8 98 C 4 98 12 108 14 124 C 15 134 18 142 24 146 C 22 128 16 108 12 88 C 9 72 20 64 28 76 C 34 86 38 104 41 122 C 46 110 52 94 59 84 C 65 75 74 82 69 94 C 62 110 56 128 54 146 C 63 134 73 124 82 118 C 90 112 96 122 88 132 C 76 146 66 164 62 184 C 74 176 88 169 98 168 C 107 167 109 178 98 184 C 82 192 68 206 60 228 Z" fill="url(#coral-pink-front)" stroke="#080f30" stroke-width="3" stroke-linejoin="round"/>
+      <!-- Warm sunlit coral highlights facing right/up -->
+      <path d="M 24 78 C 30 90 34 106 37 122" fill="none" stroke="#ffda56" stroke-width="2.2" stroke-linecap="round" opacity="0.62"/>
+      <path d="M 65 86 C 59 102 54 120 52 138" fill="none" stroke="#ffc2cf" stroke-width="2.2" stroke-linecap="round" opacity="0.7"/>
+      <path d="M 86 122 C 75 134 66 148 61 164" fill="none" stroke="#ffc2cf" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+
+      <!-- Smaller papaya-coral foreground knuckle branch -->
+      <path d="M -6 228 C 2 204 14 188 26 178 C 34 171 42 178 36 188 C 30 198 28 206 28 212 C 38 200 50 190 60 186 C 68 183 72 192 64 200 C 52 211 44 220 40 228 Z" fill="url(#coral-papaya)" stroke="#080f30" stroke-width="2.8" stroke-linejoin="round"/>
+      <path d="M 32 180 C 26 190 22 200 18 210" fill="none" stroke="#ffda56" stroke-width="1.8" stroke-linecap="round" opacity="0.58"/>
+    </g>
+
+    <!-- Low pink coral framing sprig on lower right edge of diorama -->
+    <g transform="translate(14, 0)">
+      <path d="M 468 228 C 468 212 464 198 456 188 C 450 180 458 172 466 180 C 473 187 476 196 479 205 C 483 190 489 178 498 170 C 505 164 512 171 506 181 C 498 193 494 206 492 220 C 500 212 510 206 518 205 C 525 204 527 212 518 217 C 506 223 498 226 494 228 Z" fill="url(#coral-pink-front)" stroke="#080f30" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M 501 174 C 495 186 491 198 489 210" fill="none" stroke="#ffc2cf" stroke-width="1.8" stroke-linecap="round" opacity="0.62"/>
+    </g>
+
+    <!-- Tiny Rising Bubbles drifting off cork & seabed -->
+    <g class="bubble-a">
+      <circle cx="441" cy="70" r="8.2" fill="url(#bubble-fill)" stroke="#67ffe6" stroke-width="1.6"/>
+      <path d="M 436.6 66.2 A 5.2 5.2 0 0 1 441.8 63.4" fill="none" stroke="#fff6db" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="444.4" cy="73.2" r="1.3" fill="#fff6db" opacity="0.65"/>
+
+      <circle cx="458" cy="30" r="5.4" fill="url(#bubble-fill)" stroke="#67ffe6" stroke-width="1.3"/>
+      <circle cx="456" cy="28" r="1.5" fill="#fff6db" opacity="0.9"/>
+    </g>
+
+    <g class="bubble-b">
+      <circle cx="428" cy="92" r="4.6" fill="url(#bubble-fill)" stroke="#67ffe6" stroke-width="1.2"/>
+      <circle cx="426.4" cy="90.3" r="1.2" fill="#fff6db" opacity="0.9"/>
+
+      <circle cx="468" cy="54" r="10.2" fill="url(#bubble-fill)" stroke="#67ffe6" stroke-width="1.7"/>
+      <path d="M 462.4 49.4 A 6.6 6.6 0 0 1 469.2 45.8" fill="none" stroke="#fff6db" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="472.6" cy="58.5" r="1.5" fill="#a888ff" opacity="0.72"/>
+
+      <circle cx="152" cy="86" r="4.8" fill="url(#bubble-fill)" stroke="#08d9ef" stroke-width="1.2"/>
+      <circle cx="150.2" cy="84.2" r="1.3" fill="#fff6db" opacity="0.88"/>
+    </g>
+
+    <g class="bubble-c">
+      <circle cx="448" cy="48" r="3.4" fill="url(#bubble-fill)" stroke="#67ffe6" stroke-width="1.1"/>
+      <circle cx="446.8" cy="46.8" r="0.9" fill="#fff6db" opacity="0.92"/>
+
+      <circle cx="422" cy="52" r="6" fill="url(#bubble-fill)" stroke="#67ffe6" stroke-width="1.3"/>
+      <path d="M 418.8 49.4 A 3.8 3.8 0 0 1 422.6 47.4" fill="none" stroke="#fff6db" stroke-width="1.5" stroke-linecap="round"/>
+
+      <circle cx="174" cy="60" r="3.5" fill="url(#bubble-fill)" stroke="#67ffe6" stroke-width="1.1"/>
+      <circle cx="172.8" cy="58.8" r="1" fill="#fff6db" opacity="0.9"/>
+
+      <circle cx="118" cy="108" r="3" fill="url(#bubble-fill)" stroke="#08d9ef" stroke-width="1"/>
+      <circle cx="117" cy="107" r="0.8" fill="#fff6db" opacity="0.85"/>
+    </g>
+
+    <!-- Quiet bioluminescent plankton motes (ocean side only) -->
+    <g>
+      <circle class="mote-a" cx="212" cy="42" r="1.8" fill="#67ffe6"/>
+      <circle class="mote-b" cx="294" cy="34" r="2.2" fill="#fff6db"/>
+      <circle class="mote-c" cx="356" cy="52" r="1.7" fill="#ffda56"/>
+      <circle class="mote-a" cx="122" cy="52" r="1.6" fill="#a888ff"/>
+      <circle class="mote-b" cx="246" cy="70" r="1.5" fill="#67ffe6"/>
+      <circle class="mote-c" cx="486" cy="84" r="1.8" fill="#67ffe6" opacity="0.7"/>
+      <circle class="mote-a" cx="330" cy="196" r="1.5" fill="#fff6db" opacity="0.7"/>
+    </g>
+
+    <!-- LAYER 9: TYPOGRAPHIC NOTE (crisp, calm, ultra-legible even at mobile width) -->
+    <g id="json-note">
+      <!-- Subtle crisp dark-ink poster offset (no filters) -->
+      <text class="note-text" x="598" y="88" font-size="56" letter-spacing="-0.4" fill="#04081e">I was in the file</text>
+      <text class="note-text" x="598" y="142" font-size="56" letter-spacing="-0.4" fill="#04081e">the whole time.</text>
+      <text class="note-sig" x="598" y="191" font-size="36" letter-spacing="1.8" fill="#04081e">— JSON</text>
+
+      <!-- Delicate gold-mint hairline separator between note & signature -->
+      <rect x="596" y="155" width="112" height="2" rx="1" fill="url(#sig-rule)" opacity="0.8"/>
+
+      <!-- Primary cream ink note & warm gold signature -->
+      <text class="note-text" x="596" y="86" font-size="56" letter-spacing="-0.4" fill="#fff6db">I was in the file</text>
+      <text class="note-text" x="596" y="140" font-size="56" letter-spacing="-0.4" fill="#fff6db">the whole time.</text>
+      <text class="note-sig" x="596" y="189" font-size="36" letter-spacing="1.8" fill="#ffda56">— JSON</text>
+    </g>
+
+    <!-- Refined inner poster frame hairline & outer ink contour -->
+    <rect x="8" y="8" width="1104" height="209" rx="19" ry="19" fill="none" stroke="url(#inner-frame)" stroke-width="1.5"/>
+    <rect x="1" y="1" width="1118" height="223" rx="25" ry="25" fill="none" stroke="#080f30" stroke-width="2"/>
+  </g>
+</svg>

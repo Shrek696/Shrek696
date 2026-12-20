@@ -1,0 +1,579 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="200" viewBox="0 0 1120 200" role="img" aria-labelledby="inst-title inst-desc">
+  <title id="inst-title">Deep End Nautical Instrument Panel</title>
+  <desc id="inst-desc">Satirical hand-illustrated marine dashboard with three gauges: Coding depth at 3 cm on a deep-sea fathometer registering only the first coral tick, AI plans at MAX on a full glowing power column, and Confidence at 999% with a pressure needle bent past max into the frame.</desc>
+  <!-- Satirical nautical instrument illustration. No live telemetry. -->
+  <defs>
+    <clipPath id="panel-clip">
+      <rect x="1.5" y="1.5" width="1117" height="197" rx="26"/>
+    </clipPath>
+    <clipPath id="fatho-glass-clip">
+      <rect x="303" y="42" width="38" height="116" rx="14"/>
+    </clipPath>
+    <clipPath id="power-glass-clip">
+      <rect x="619" y="46" width="88" height="112" rx="11"/>
+    </clipPath>
+    <clipPath id="dial-glass-clip">
+      <circle cx="1018" cy="100" r="47"/>
+    </clipPath>
+
+    <!-- Marine Hull & Bay Gradients -->
+    <linearGradient id="hull-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0e2c69"/>
+      <stop offset="48%" stop-color="#081c4a"/>
+      <stop offset="100%" stop-color="#050f30"/>
+    </linearGradient>
+    <linearGradient id="bay-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#051336"/>
+      <stop offset="55%" stop-color="#081d4d"/>
+      <stop offset="100%" stop-color="#0b2660"/>
+    </linearGradient>
+    <linearGradient id="top-sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#08d9ef" stop-opacity="0.22"/>
+      <stop offset="28%" stop-color="#67ffe6" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#fff6db" stop-opacity="0.36"/>
+      <stop offset="76%" stop-color="#08d9ef" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#a888ff" stop-opacity="0.26"/>
+    </linearGradient>
+    <linearGradient id="divider-metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#050c28"/>
+      <stop offset="35%" stop-color="#1b3e85"/>
+      <stop offset="65%" stop-color="#0e2457"/>
+      <stop offset="100%" stop-color="#050c28"/>
+    </linearGradient>
+    <linearGradient id="caustic-ray" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#67ffe6" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#08d9ef" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#08d9ef" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Stylized 2.5D Marine Brass Gradients -->
+    <linearGradient id="brass-h" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9e6216"/>
+      <stop offset="26%" stop-color="#ffda56"/>
+      <stop offset="52%" stop-color="#e5a42c"/>
+      <stop offset="84%" stop-color="#9d5f15"/>
+      <stop offset="100%" stop-color="#6e3e0b"/>
+    </linearGradient>
+    <linearGradient id="brass-v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe784"/>
+      <stop offset="38%" stop-color="#e7a52d"/>
+      <stop offset="78%" stop-color="#a16216"/>
+      <stop offset="100%" stop-color="#6d3e0c"/>
+    </linearGradient>
+    <linearGradient id="brass-bezel" x1="0.12" y1="0.08" x2="0.88" y2="0.92">
+      <stop offset="0%" stop-color="#fff2ad"/>
+      <stop offset="22%" stop-color="#ffda56"/>
+      <stop offset="55%" stop-color="#cf8a1f"/>
+      <stop offset="85%" stop-color="#854e10"/>
+      <stop offset="100%" stop-color="#c4831e"/>
+    </linearGradient>
+    <radialGradient id="rivet-grad" cx="0.35" cy="0.3" r="0.7">
+      <stop offset="0%" stop-color="#fff6db"/>
+      <stop offset="38%" stop-color="#ffda56"/>
+      <stop offset="78%" stop-color="#b26f19"/>
+      <stop offset="100%" stop-color="#5d3309"/>
+    </radialGradient>
+
+    <!-- Bay 1: Fathometer Gradients -->
+    <linearGradient id="abyss-tube" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f3f82"/>
+      <stop offset="18%" stop-color="#082055"/>
+      <stop offset="55%" stop-color="#051236"/>
+      <stop offset="100%" stop-color="#03091f"/>
+    </linearGradient>
+    <linearGradient id="shallow-water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#67ffe6"/>
+      <stop offset="55%" stop-color="#08d9ef"/>
+      <stop offset="100%" stop-color="#0787b8"/>
+    </linearGradient>
+    <radialGradient id="coral-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ff7653" stop-opacity="0.9"/>
+      <stop offset="48%" stop-color="#ff7653" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#ff7653" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Bay 2: Full Power Column Gradients -->
+    <radialGradient id="power-aura" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#67ffe6" stop-opacity="0.44"/>
+      <stop offset="55%" stop-color="#08d9ef" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#08d9ef" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cell-1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#069ac8"/>
+      <stop offset="42%" stop-color="#08d9ef"/>
+      <stop offset="100%" stop-color="#06a2cf"/>
+    </linearGradient>
+    <linearGradient id="cell-2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#08b9df"/>
+      <stop offset="42%" stop-color="#2cf0f7"/>
+      <stop offset="100%" stop-color="#08c4e4"/>
+    </linearGradient>
+    <linearGradient id="cell-3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#19d8e3"/>
+      <stop offset="42%" stop-color="#67ffe6"/>
+      <stop offset="100%" stop-color="#22e3e0"/>
+    </linearGradient>
+    <linearGradient id="cell-4" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#48f5d8"/>
+      <stop offset="42%" stop-color="#9effeb"/>
+      <stop offset="100%" stop-color="#52f6d6"/>
+    </linearGradient>
+    <linearGradient id="cell-5" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#97f7b8"/>
+      <stop offset="45%" stop-color="#ffea85"/>
+      <stop offset="100%" stop-color="#a8f5b8"/>
+    </linearGradient>
+    <linearGradient id="cell-6" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffbf42"/>
+      <stop offset="45%" stop-color="#fff6db"/>
+      <stop offset="72%" stop-color="#ffda56"/>
+      <stop offset="100%" stop-color="#ffaa38"/>
+    </linearGradient>
+    <linearGradient id="power-sweep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff6db" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#fff6db" stop-opacity="0.5"/>
+      <stop offset="55%" stop-color="#67ffe6" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#fff6db" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="crown-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fff6db" stop-opacity="0.95"/>
+      <stop offset="40%" stop-color="#ffda56" stop-opacity="0.56"/>
+      <stop offset="100%" stop-color="#ffda56" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Bay 3: Overdriven Pressure Dial Gradients -->
+    <radialGradient id="dial-face" cx="0.42" cy="0.36" r="0.65">
+      <stop offset="0%" stop-color="#13357a"/>
+      <stop offset="55%" stop-color="#081a47"/>
+      <stop offset="100%" stop-color="#040d29"/>
+    </radialGradient>
+    <linearGradient id="needle-grad" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#ffa785"/>
+      <stop offset="35%" stop-color="#ff7653"/>
+      <stop offset="82%" stop-color="#f24d35"/>
+      <stop offset="100%" stop-color="#ffda56"/>
+    </linearGradient>
+    <radialGradient id="strain-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fff6db" stop-opacity="0.96"/>
+      <stop offset="35%" stop-color="#ffda56" stop-opacity="0.65"/>
+      <stop offset="70%" stop-color="#ff7653" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#ff7653" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    .label {
+      font-family: 'SF Pro Rounded', 'Segoe UI Rounded', 'Arial Rounded MT Bold', 'Nunito', 'Quicksand', ui-rounded, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.25px;
+      fill: #c8edff;
+    }
+    .value {
+      font-family: 'SF Pro Rounded', 'Segoe UI Rounded', 'Arial Rounded MT Bold', 'Nunito', 'Quicksand', ui-rounded, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 62px;
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+    .val-cream { fill: #fff6db; }
+    .val-mint  { fill: #67ffe6; }
+    .val-sun   { fill: #ffda56; }
+
+    .caustic-drift,
+    .bobber-float,
+    .coral-pulse,
+    .sonar-ping,
+    .micro-bubble,
+    .power-breathe,
+    .power-sheen,
+    .crown-pulse,
+    .needle-strain,
+    .impact-spark {
+      transform-origin: 0px 0px;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .caustic-drift {
+        animation: causticDrift 12s ease-in-out infinite;
+      }
+      .bobber-float {
+        animation: bobberFloat 4s ease-in-out infinite;
+      }
+      .coral-pulse {
+        animation: coralPulse 6s ease-in-out infinite;
+      }
+      .sonar-ping {
+        animation: sonarPing 6s cubic-bezier(0.22, 0.8, 0.36, 1) infinite;
+      }
+      .micro-bubble {
+        animation: microBubble 4s ease-in-out infinite;
+      }
+      .power-breathe {
+        animation: powerBreathe 4s ease-in-out infinite;
+      }
+      .power-sheen {
+        animation: powerSheen 6s ease-in-out infinite;
+      }
+      .crown-pulse {
+        animation: crownPulse 4s ease-in-out infinite;
+      }
+      .needle-strain {
+        animation: needleStrain 12s ease-in-out infinite;
+      }
+      .impact-spark {
+        animation: impactSpark 12s ease-in-out infinite;
+      }
+    }
+
+    @keyframes causticDrift {
+      0%, 100% { transform: translateX(0px); opacity: 0.78; }
+      50%      { transform: translateX(18px); opacity: 1; }
+    }
+    @keyframes bobberFloat {
+      0%, 100% { transform: translateY(0px); }
+      50%      { transform: translateY(2.2px); }
+    }
+    @keyframes coralPulse {
+      0%, 100% { opacity: 0.8; transform: scale(1); }
+      24%      { opacity: 1; transform: scale(1.18); }
+      55%      { opacity: 0.84; transform: scale(1.02); }
+    }
+    @keyframes sonarPing {
+      0%       { transform: scale(0.55); opacity: 0; }
+      6%       { transform: scale(0.75); opacity: 0.88; }
+      45%      { transform: scale(2.3); opacity: 0; }
+      100%     { transform: scale(2.3); opacity: 0; }
+    }
+    @keyframes microBubble {
+      0%       { transform: translateY(4px) scale(0.75); opacity: 0; }
+      25%      { transform: translateY(1.5px) scale(1); opacity: 0.92; }
+      75%      { transform: translateY(-2px) scale(0.9); opacity: 0.72; }
+      100%     { transform: translateY(-4px) scale(0.6); opacity: 0; }
+    }
+    @keyframes powerBreathe {
+      0%, 100% { opacity: 0.88; }
+      50%      { opacity: 1; }
+    }
+    @keyframes powerSheen {
+      0%       { transform: translateY(96px); opacity: 0; }
+      18%      { opacity: 0.95; }
+      76%      { opacity: 0.95; }
+      92%, 100%{ transform: translateY(-96px); opacity: 0; }
+    }
+    @keyframes crownPulse {
+      0%, 100% { transform: scale(0.95); opacity: 0.8; }
+      50%      { transform: scale(1.14); opacity: 1; }
+    }
+    @keyframes needleStrain {
+      0%, 100% { transform: rotate(0deg); }
+      28%      { transform: rotate(0deg); }
+      33%      { transform: rotate(2.6deg); }
+      37%      { transform: rotate(-0.5deg); }
+      41%      { transform: rotate(1.9deg); }
+      46%      { transform: rotate(0deg); }
+      74%      { transform: rotate(0deg); }
+      79%      { transform: rotate(2.9deg); }
+      83%      { transform: rotate(-0.4deg); }
+      87%      { transform: rotate(1.6deg); }
+      92%      { transform: rotate(0deg); }
+    }
+    @keyframes impactSpark {
+      0%, 100% { transform: scale(0.9) rotate(0deg); opacity: 0.78; }
+      28%      { transform: scale(0.9) rotate(0deg); opacity: 0.78; }
+      34%      { transform: scale(1.26) rotate(14deg); opacity: 1; }
+      44%      { transform: scale(0.94) rotate(0deg); opacity: 0.8; }
+      74%      { transform: scale(0.9) rotate(0deg); opacity: 0.78; }
+      80%      { transform: scale(1.3) rotate(-14deg); opacity: 1; }
+      91%      { transform: scale(0.9) rotate(0deg); opacity: 0.78; }
+    }
+  </style>
+
+  <!-- Main Marine Hull Plate (rx=26) -->
+  <g clip-path="url(#panel-clip)">
+    <rect x="1.5" y="1.5" width="1117" height="197" rx="26" fill="url(#hull-bg)"/>
+
+    <!-- Subtle Ambient Underwater Light Rays -->
+    <g class="caustic-drift">
+      <polygon points="110,0 245,0 170,200 55,200" fill="url(#caustic-ray)"/>
+      <polygon points="485,0 635,0 555,200 420,200" fill="url(#caustic-ray)"/>
+      <polygon points="860,0 990,0 915,200 795,200" fill="url(#caustic-ray)"/>
+    </g>
+
+    <!-- Upper Enamel Specular Rim & Lower Bevel -->
+    <path d="M 28 5.5 L 1092 5.5" stroke="url(#top-sheen)" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M 28 194.5 L 1092 194.5" stroke="#03081c" stroke-width="3" stroke-linecap="round" opacity="0.82"/>
+
+    <!-- Three Equal Recessed Instrument Bays (width 348 each, margins 18, dividers 20) -->
+    <!-- Bay 1: x=18..366 -->
+    <rect x="18" y="18" width="348" height="164" rx="16" fill="url(#bay-bg)" stroke="#080f30" stroke-width="3"/>
+    <path d="M 34 20.5 L 350 20.5" stroke="#03091f" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+    <path d="M 34 180 L 350 180" stroke="#22529e" stroke-width="1.6" stroke-linecap="round" opacity="0.72"/>
+
+    <!-- Bay 2: x=386..734 -->
+    <rect x="386" y="18" width="348" height="164" rx="16" fill="url(#bay-bg)" stroke="#080f30" stroke-width="3"/>
+    <path d="M 402 20.5 L 718 20.5" stroke="#03091f" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+    <path d="M 402 180 L 718 180" stroke="#22529e" stroke-width="1.6" stroke-linecap="round" opacity="0.72"/>
+
+    <!-- Bay 3: x=754..1102 -->
+    <rect x="754" y="18" width="348" height="164" rx="16" fill="url(#bay-bg)" stroke="#080f30" stroke-width="3"/>
+    <path d="M 770 20.5 L 1086 20.5" stroke="#03091f" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+    <path d="M 770 180 L 1086 180" stroke="#22529e" stroke-width="1.6" stroke-linecap="round" opacity="0.72"/>
+
+    <!-- Stylized Marine Bulkhead Dividers & Brass Rivets -->
+    <!-- Divider 1 (x=376) -->
+    <rect x="372" y="16" width="8" height="168" rx="4" fill="url(#divider-metal)" stroke="#080f30" stroke-width="1.5"/>
+    <circle cx="376" cy="30" r="4.6" fill="url(#rivet-grad)" stroke="#080f30" stroke-width="1.8"/>
+    <circle cx="376" cy="170" r="4.6" fill="url(#rivet-grad)" stroke="#080f30" stroke-width="1.8"/>
+    <!-- Divider 2 (x=744) -->
+    <rect x="740" y="16" width="8" height="168" rx="4" fill="url(#divider-metal)" stroke="#080f30" stroke-width="1.5"/>
+    <circle cx="744" cy="30" r="4.6" fill="url(#rivet-grad)" stroke="#080f30" stroke-width="1.8"/>
+    <circle cx="744" cy="170" r="4.6" fill="url(#rivet-grad)" stroke="#080f30" stroke-width="1.8"/>
+
+    <!-- Decorative Brass Corner Rim Accents (2.5D Nautical Brackets) -->
+    <path d="M 10 34 A 20 20 0 0 1 30 10" fill="none" stroke="url(#brass-v)" stroke-width="3.2" stroke-linecap="round" opacity="0.8"/>
+    <path d="M 1090 10 A 20 20 0 0 1 1110 34" fill="none" stroke="url(#brass-v)" stroke-width="3.2" stroke-linecap="round" opacity="0.8"/>
+    <path d="M 10 166 A 20 20 0 0 0 30 190" fill="none" stroke="url(#brass-v)" stroke-width="3.2" stroke-linecap="round" opacity="0.6"/>
+    <path d="M 1090 190 A 20 20 0 0 0 1110 166" fill="none" stroke="url(#brass-v)" stroke-width="3.2" stroke-linecap="round" opacity="0.6"/>
+
+    <!-- ================================================================ -->
+    <!-- COLUMN 1: Coding depth -> 3 cm (Vertical Submarine Fathometer)   -->
+    <!-- ================================================================ -->
+    <text x="38" y="70" class="label">Coding depth</text>
+    <text x="38" y="149" class="value val-cream">3 cm</text>
+
+    <g id="fathometer">
+      <!-- Recessed Brass-Bordered Graduated Scale Backing Plate -->
+      <rect x="270" y="39" width="31" height="122" rx="7" fill="#071944" stroke="#080f30" stroke-width="2.2"/>
+      <line x1="294" y1="47" x2="294" y2="153" stroke="#315da8" stroke-width="1.8" stroke-linecap="round"/>
+
+      <!-- Deep Abyssal Dormant Ticks (8 unlit ticks plunging deep) -->
+      <g stroke-linecap="round">
+        <line x1="282" y1="63"  x2="294" y2="63"  stroke="#4272bd" stroke-width="2.4"/>
+        <line x1="277" y1="75"  x2="294" y2="75"  stroke="#5c92e0" stroke-width="2.8"/>
+        <line x1="282" y1="87"  x2="294" y2="87"  stroke="#4272bd" stroke-width="2.4"/>
+        <line x1="277" y1="99"  x2="294" y2="99"  stroke="#5c92e0" stroke-width="2.8"/>
+        <line x1="282" y1="111" x2="294" y2="111" stroke="#4272bd" stroke-width="2.4"/>
+        <line x1="277" y1="123" x2="294" y2="123" stroke="#5c92e0" stroke-width="2.8"/>
+        <line x1="282" y1="135" x2="294" y2="135" stroke="#4272bd" stroke-width="2.4"/>
+        <line x1="277" y1="147" x2="294" y2="147" stroke="#5c92e0" stroke-width="2.8"/>
+      </g>
+
+      <!-- The ONE Barely-Registered Coral Tick (3 cm!) -->
+      <g transform="translate(285, 51)">
+        <circle cx="0" cy="0" r="20" fill="url(#coral-glow)" class="coral-pulse"/>
+        <circle cx="0" cy="0" r="6.5" fill="none" stroke="#ff7653" stroke-width="2.2" class="sonar-ping"/>
+      </g>
+      <rect x="274" y="48" width="21" height="6" rx="3" fill="#ff7653" stroke="#080f30" stroke-width="1.5"/>
+      <line x1="277" y1="50.2" x2="292" y2="50.2" stroke="#ffe1d4" stroke-width="1.5" stroke-linecap="round"/>
+      <!-- Coral indicator chevron pointing to the shallow waterline -->
+      <polygon points="296.5,51 302.5,47 302.5,55" fill="#ff7653" stroke="#080f30" stroke-width="1.2"/>
+
+      <!-- Glass Depth Sight-Column -->
+      <rect x="303" y="42" width="38" height="116" rx="14" fill="url(#abyss-tube)"/>
+
+      <!-- Contents Clipped Inside Glass Column -->
+      <g clip-path="url(#fatho-glass-clip)">
+        <!-- Subtle inner water depth markers inside empty abyss -->
+        <line x1="308" y1="75"  x2="318" y2="75"  stroke="#1a4084" stroke-width="1.6" stroke-linecap="round"/>
+        <line x1="308" y1="99"  x2="321" y2="99"  stroke="#1a4084" stroke-width="1.6" stroke-linecap="round"/>
+        <line x1="308" y1="123" x2="318" y2="123" stroke="#1a4084" stroke-width="1.6" stroke-linecap="round"/>
+        <line x1="308" y1="147" x2="321" y2="147" stroke="#1a4084" stroke-width="1.6" stroke-linecap="round"/>
+
+        <!-- Tiny 3 cm Surface Water Sliver & Buoyant Coral Bobber -->
+        <g transform="translate(322, 50)">
+          <g class="bobber-float">
+            <!-- Shallow luminous aqua layer (barely 10px deep!) -->
+            <rect x="-22" y="-12" width="44" height="14" fill="url(#shallow-water)" opacity="0.92"/>
+            <path d="M -22 1 Q -10 -1.5 0 1 T 22 1 L 22 4.5 L -22 4.5 Z" fill="#08d9ef" opacity="0.5"/>
+            <path d="M -21 1 Q -10 -1.2 0 1 T 21 1" fill="none" stroke="#fff6db" stroke-width="2" stroke-linecap="round" opacity="0.95"/>
+            <!-- Tiny cel-shaded papaya-coral depth float -->
+            <rect x="-10" y="-3.5" width="20" height="7" rx="3.5" fill="#ff7653" stroke="#080f30" stroke-width="1.8"/>
+            <line x1="-6" y1="-1.2" x2="4" y2="-1.2" stroke="#fff6db" stroke-width="1.6" stroke-linecap="round"/>
+          </g>
+        </g>
+
+        <!-- Microscopic Bubble Rising Inside the 3 cm Puddle -->
+        <g transform="translate(313, 48)">
+          <circle cx="0" cy="0" r="1.9" fill="#fff6db" class="micro-bubble"/>
+        </g>
+
+        <!-- Hand-Crafted Glass Cylindrical Shading & Specular Shines -->
+        <rect x="334" y="42" width="7" height="116" fill="#040a21" opacity="0.48"/>
+        <rect x="307" y="46" width="5" height="106" rx="2.5" fill="#fff6db" opacity="0.16"/>
+        <polygon points="303,82 341,62 341,71 303,91" fill="#fff6db" opacity="0.13"/>
+        <polygon points="303,96 341,76 341,80 303,100" fill="#67ffe6" opacity="0.09"/>
+      </g>
+
+      <!-- Crisp Ink Outline Around Glass Tube -->
+      <rect x="303" y="42" width="38" height="116" rx="14" fill="none" stroke="#080f30" stroke-width="2.6"/>
+
+      <!-- Brass Top & Bottom Fathometer End-Caps -->
+      <rect x="298" y="32" width="48" height="13" rx="6" fill="url(#brass-h)" stroke="#080f30" stroke-width="2.5"/>
+      <line x1="305" y1="36" x2="327" y2="36" stroke="#fff6db" stroke-width="1.8" stroke-linecap="round" opacity="0.82"/>
+      <rect x="298" y="155" width="48" height="13" rx="6" fill="url(#brass-h)" stroke="#080f30" stroke-width="2.5"/>
+      <line x1="305" y1="159" x2="327" y2="159" stroke="#fff6db" stroke-width="1.8" stroke-linecap="round" opacity="0.72"/>
+    </g>
+
+    <!-- ================================================================ -->
+    <!-- COLUMN 2: AI plans -> MAX (Full Glowing Nautical Power Column)   -->
+    <!-- ================================================================ -->
+    <text x="406" y="70" class="label">AI plans</text>
+    <text x="406" y="149" class="value val-mint">MAX</text>
+
+    <g id="power-meter">
+      <!-- Soft Ambient Glow Behind Full Column -->
+      <g transform="translate(663, 102)">
+        <ellipse cx="0" cy="0" rx="64" ry="66" fill="url(#power-aura)" class="power-breathe"/>
+      </g>
+
+      <!-- Glowing Sun-Gold Top Pressure Crown -->
+      <g transform="translate(663, 38)">
+        <circle cx="0" cy="0" r="19" fill="url(#crown-glow)" class="crown-pulse"/>
+      </g>
+      <path d="M 649 41 A 14 11.5 0 0 1 677 41 Z" fill="#ffda56" stroke="#080f30" stroke-width="2.4"/>
+      <circle cx="659" cy="36" r="2.6" fill="#fff6db" opacity="0.92"/>
+
+      <!-- Brass Side Clamps / Framing Rails -->
+      <rect x="609" y="47" width="9" height="110" rx="4.5" fill="url(#brass-v)" stroke="#080f30" stroke-width="2.2"/>
+      <rect x="708" y="47" width="9" height="110" rx="4.5" fill="url(#brass-v)" stroke="#080f30" stroke-width="2.2"/>
+
+      <!-- Five All-Lit Mini Side Indicator Notches (Contrasting Bay 1's Lone Tick) -->
+      <g fill="#67ffe6" stroke="#080f30" stroke-width="1">
+        <rect x="598" y="59"  width="8" height="4.8" rx="2.2"/>
+        <rect x="598" y="78"  width="8" height="4.8" rx="2.2"/>
+        <rect x="598" y="97"  width="8" height="4.8" rx="2.2"/>
+        <rect x="598" y="116" width="8" height="4.8" rx="2.2"/>
+        <rect x="598" y="135" width="8" height="4.8" rx="2.2"/>
+      </g>
+
+      <!-- Recessed Glass Power Chamber -->
+      <rect x="619" y="46" width="88" height="112" rx="11" fill="#040d28"/>
+
+      <!-- Six Full-Charge Luminous Energy Cells -->
+      <g clip-path="url(#power-glass-clip)">
+        <g class="power-breathe">
+          <!-- Cell 6 (Top MAX - Sun Gold) -->
+          <rect x="625" y="51.5" width="76" height="13.8" rx="4.5" fill="url(#cell-6)" stroke="#080f30" stroke-width="1.8"/>
+          <line x1="630" y1="55" x2="694" y2="55" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.72"/>
+
+          <!-- Cell 5 (Mint-Gold) -->
+          <rect x="625" y="68.8" width="76" height="13.8" rx="4.5" fill="url(#cell-5)" stroke="#080f30" stroke-width="1.8"/>
+          <line x1="630" y1="72.3" x2="694" y2="72.3" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.62"/>
+
+          <!-- Cell 4 (Radiant Mint) -->
+          <rect x="625" y="86.1" width="76" height="13.8" rx="4.5" fill="url(#cell-4)" stroke="#080f30" stroke-width="1.8"/>
+          <line x1="630" y1="89.6" x2="694" y2="89.6" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.58"/>
+
+          <!-- Cell 3 (Sea Mint) -->
+          <rect x="625" y="103.4" width="76" height="13.8" rx="4.5" fill="url(#cell-3)" stroke="#080f30" stroke-width="1.8"/>
+          <line x1="630" y1="106.9" x2="694" y2="106.9" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+
+          <!-- Cell 2 (Bright Aqua) -->
+          <rect x="625" y="120.7" width="76" height="13.8" rx="4.5" fill="url(#cell-2)" stroke="#080f30" stroke-width="1.8"/>
+          <line x1="630" y1="124.2" x2="694" y2="124.2" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.52"/>
+
+          <!-- Cell 1 (Bottom Radiant Sea) -->
+          <rect x="625" y="138" width="76" height="13.8" rx="4.5" fill="url(#cell-1)" stroke="#080f30" stroke-width="1.8"/>
+          <line x1="630" y1="141.5" x2="694" y2="141.5" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.48"/>
+        </g>
+
+        <!-- Serene Upward Charge Sheen (Animated) -->
+        <g transform="translate(663, 102)">
+          <rect x="-48" y="-26" width="96" height="52" fill="url(#power-sweep)" class="power-sheen"/>
+        </g>
+
+        <!-- Hand-Crafted Diagonal Glass Reflections -->
+        <polygon points="619,80 707,46 707,58 619,92" fill="#fff6db" opacity="0.16"/>
+        <polygon points="619,100 707,66 707,71 619,105" fill="#fff6db" opacity="0.11"/>
+      </g>
+
+      <!-- Crisp Ink Border + Top/Bottom Brass Collars -->
+      <rect x="619" y="46" width="88" height="112" rx="11" fill="none" stroke="#080f30" stroke-width="2.6"/>
+      <rect x="614" y="40" width="98" height="11" rx="5.5" fill="url(#brass-h)" stroke="#080f30" stroke-width="2.4"/>
+      <line x1="622" y1="43.5" x2="658" y2="43.5" stroke="#fff6db" stroke-width="1.6" stroke-linecap="round" opacity="0.78"/>
+      <rect x="614" y="153" width="98" height="12" rx="6" fill="url(#brass-h)" stroke="#080f30" stroke-width="2.4"/>
+      <line x1="622" y1="156.5" x2="658" y2="156.5" stroke="#fff6db" stroke-width="1.6" stroke-linecap="round" opacity="0.72"/>
+    </g>
+
+    <!-- ================================================================ -->
+    <!-- COLUMN 3: Confidence -> 999% (Overdriven Dial, Bent Needle)      -->
+    <!-- ================================================================ -->
+    <text x="774" y="70" class="label">Confidence</text>
+    <text x="774" y="149" class="value val-sun">999%</text>
+
+    <g id="pressure-dial">
+      <!-- Subtle Drop Shadow Under Dial Bezel -->
+      <circle cx="1020" cy="103" r="59" fill="#03081c" opacity="0.65"/>
+
+      <!-- 2.5D Cel-Shaded Circular Brass Bezel (cx=1018, cy=100, r=58) -->
+      <circle cx="1018" cy="100" r="58" fill="url(#brass-bezel)" stroke="#080f30" stroke-width="3"/>
+      <!-- Bezel Top-Left Specular Arc -->
+      <path d="M 971 71 A 54 54 0 0 1 1047 54" fill="none" stroke="#fff6db" stroke-width="2.5" stroke-linecap="round" opacity="0.74"/>
+      <!-- Inner Recessed Rim -->
+      <circle cx="1018" cy="100" r="48" fill="url(#dial-face)" stroke="#080f30" stroke-width="2.6"/>
+
+      <!-- Dial Markings & Graduated Zones (Zero Numbers!) -->
+      <g clip-path="url(#dial-glass-clip)">
+        <!-- Subtle Engraved Inner Ring -->
+        <circle cx="1018" cy="100" r="25" fill="none" stroke="#183a7d" stroke-width="1.4" opacity="0.82"/>
+
+        <!-- Safe Zone (Radiant Sea: 155 deg -> 265 deg, R=38) -->
+        <path d="M 983.6 116.1 A 38 38 0 0 1 1014.7 62.1" fill="none" stroke="#08d9ef" stroke-width="5.8" stroke-linecap="round"/>
+        <!-- High Zone (Sun Gold: 265 deg -> 335 deg, R=38) -->
+        <path d="M 1014.7 62.1 A 38 38 0 0 1 1052.4 83.9" fill="none" stroke="#ffda56" stroke-width="5.8" stroke-linecap="round"/>
+        <!-- Redline Zone (Papaya Coral: 335 deg -> 15 deg, R=38) -->
+        <path d="M 1052.4 83.9 A 38 38 0 0 1 1054.7 109.8" fill="none" stroke="#ff7653" stroke-width="6.8" stroke-linecap="round"/>
+
+        <!-- 9 Crisp Radial Tick Marks (155 deg to 15 deg, no numbers) -->
+        <g stroke-linecap="round" stroke-width="2.3">
+          <line x1="992.6"  y1="111.8" x2="988.1"  y2="113.9" stroke="#67ffe6"/>
+          <line x1="990.0"  y1="98.8"  x2="985.0"  y2="98.6"  stroke="#67ffe6"/>
+          <line x1="993.8"  y1="86.0"  x2="989.4"  y2="83.5"  stroke="#67ffe6"/>
+          <line x1="1003.0" y1="76.4"  x2="1000.3" y2="72.2"  stroke="#67ffe6"/>
+          <line x1="1015.6" y1="72.1"  x2="1015.1" y2="67.1"  stroke="#fff6db"/>
+          <line x1="1028.7" y1="74.1"  x2="1030.6" y2="69.5"  stroke="#ffda56"/>
+          <line x1="1039.4" y1="82.0"  x2="1043.3" y2="78.8"  stroke="#ffda56"/>
+          <line x1="1045.3" y1="93.9"  x2="1050.2" y2="92.9"  stroke="#ff7653"/>
+          <line x1="1045.0" y1="107.2" x2="1049.9" y2="108.5" stroke="#ff7653"/>
+        </g>
+
+        <!-- Hand-Crafted Sapphire Glass Specular Crescent (Under Protruding Needle!) -->
+        <path d="M 978 85 A 42 42 0 0 1 1043 65 Q 1016 79 989 102 Z" fill="#fff6db" opacity="0.14"/>
+        <ellipse cx="994" cy="75" rx="6.8" ry="3.4" transform="rotate(-34 994 75)" fill="#fff6db" opacity="0.28"/>
+      </g>
+
+      <!-- Impact Glow & Comic Stress Spark Where Bent Needle Jams Right Into Bay Frame -->
+      <g transform="translate(1099, 134)">
+        <circle cx="0" cy="0" r="20" fill="url(#strain-glow)" class="impact-spark"/>
+        <g class="impact-spark">
+          <!-- Crisp 4-point cel-shaded sun-gold spark -->
+          <path d="M 0 -11 L 2.6 -2.6 L 11 0 L 2.6 2.6 L 0 11 L -2.6 2.6 L -11 0 L -2.6 -2.6 Z" fill="#ffda56" stroke="#080f30" stroke-width="1.4"/>
+          <circle cx="0" cy="0" r="2.4" fill="#fff6db"/>
+        </g>
+      </g>
+
+      <!-- THE BENT OVERDRIVEN NEEDLE (Pivoted at Dial Hub 1018, 100; Bends Past Stop Pin & Busts Across Brass Bezel Into Frame!) -->
+      <g transform="translate(1018, 100)">
+        <g class="needle-strain">
+          <!-- Needle drop shadow for 2.5D depth over bezel -->
+          <path d="M -15 -2 L 0 -3 L 36 8 Q 58 15 82 36 Q 55 24 33 15.5 L 0 7.5 L -15 4.5 Z" fill="#04091d" opacity="0.48"/>
+          <!-- Bent Papaya-Coral Needle Body -->
+          <path d="M -16 -4.5 L 0 -5.5 L 36 5 Q 58 12 83 34 Q 55 21 33 12.5 L 0 5.5 L -16 2.5 Z" fill="url(#needle-grad)" stroke="#080f30" stroke-width="2.5" stroke-linejoin="round"/>
+          <!-- Crisp Cel-Shaded Top Spine Highlight -->
+          <path d="M 4 -2 L 35 7 Q 55 13.5 75 29.5" fill="none" stroke="#ffe2d2" stroke-width="1.8" stroke-linecap="round"/>
+          <!-- Central Brass Hub Cap -->
+          <circle cx="0" cy="0" r="10" fill="url(#brass-bezel)" stroke="#080f30" stroke-width="2.5"/>
+          <circle cx="-2.4" cy="-2.4" r="3.2" fill="#fff6db" opacity="0.9"/>
+        </g>
+      </g>
+
+      <!-- Chunky Brass MAX Stop Pin (Sitting Right Underneath the Bent Needle's Fulcrum!) -->
+      <circle cx="1052.5" cy="115.5" r="4.5" fill="url(#rivet-grad)" stroke="#080f30" stroke-width="1.9"/>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Ink Frame (rx=26, Day & Night Compatible) -->
+  <rect x="1.5" y="1.5" width="1117" height="197" rx="26" fill="none" stroke="#080f30" stroke-width="3"/>
+  <!-- Subtle Inner Bright Rim so Dark Mode Edges Stay Razor Sharp -->
+  <rect x="4" y="4" width="1112" height="192" rx="23.5" fill="none" stroke="#3a72c9" stroke-width="1.35" opacity="0.78"/>
+</svg>
