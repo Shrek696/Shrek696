@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 178" fill="none">
+<defs>
+<clipPath id="tide-clip"><rect width="800" height="178"/></clipPath>
+<linearGradient id="tide-rubber" x2="0" y2="1">
+<stop stop-color="#fff998"/><stop offset=".23" stop-color="#ffe242"/>
+<stop offset=".68" stop-color="#ffb01c"/><stop offset="1" stop-color="#ff6732"/>
+</linearGradient>
+<linearGradient id="tide-back-sea" x2="0" y2="1">
+<stop stop-color="#214477" stop-opacity=".57"/>
+<stop offset=".55" stop-color="#0a3369" stop-opacity=".86"/>
+<stop offset="1" stop-color="#07183c"/>
+</linearGradient>
+<linearGradient id="tide-front-sea" x2="0" y2="1">
+<stop stop-color="#17597a"/>
+<stop offset=".45" stop-color="#173d61"/>
+<stop offset="1" stop-color="#0d213e"/>
+</linearGradient>
+<linearGradient id="tide-crest" x1="0" y1="0" x2="1" y2="0">
+<stop stop-color="#35b6e8" stop-opacity=".5"/>
+<stop offset=".35" stop-color="#5ce4ff" stop-opacity=".8"/>
+<stop offset=".78" stop-color="#7ef5ff" stop-opacity=".95"/>
+<stop offset="1" stop-color="#3ec7ee" stop-opacity=".62"/>
+</linearGradient>
+<radialGradient id="tide-duck-glow" cx=".5" cy=".5" r=".5">
+<stop stop-color="#ffd966" stop-opacity=".26"/>
+<stop offset=".62" stop-color="#45daf5" stop-opacity=".1"/>
+<stop offset="1" stop-color="#45daf5" stop-opacity="0"/>
+</radialGradient>
+<path id="tide-spark" d="M0-9.5Q1.1-1.1 8 0Q1.1 1.1 0 9.5Q-1.1 1.1-8 0Q-1.1-1.1 0-9.5Z"/>
+</defs>
+<style>
+@media (prefers-reduced-motion:no-preference){
+.tide-duck{animation:tide-bob 6s ease-in-out infinite}
+.tide-wb{animation:tide-sway-b 6s ease-in-out infinite}
+.tide-wf{animation:tide-sway-f 6s ease-in-out infinite}
+.tide-g1{animation:tide-shimmer 6s ease-in-out infinite}
+.tide-g2{animation:tide-shimmer 6s ease-in-out -3s infinite}
+.tide-ref{animation:tide-reflect 6s ease-in-out infinite}
+.tide-t1{animation:tide-twinkle 4s ease-in-out infinite}
+.tide-t2{animation:tide-twinkle 6s ease-in-out -1.5s infinite}
+@keyframes tide-bob{0%,100%{transform:translateY(0) rotate(0deg)}28%{transform:translateY(-3.5px) rotate(2deg)}54%{transform:translateY(-6px) rotate(-.5deg)}80%{transform:translateY(-1px) rotate(-1.9deg)}}
+@keyframes tide-sway-b{0%,100%{transform:translate(0,0)}50%{transform:translate(29px,2px)}}
+@keyframes tide-sway-f{0%,100%{transform:translate(0,0)}50%{transform:translate(-19px,-3px)}}
+@keyframes tide-shimmer{0%,100%{opacity:.82;transform:translateX(0)}50%{opacity:.38;transform:translateX(-5px)}}
+@keyframes tide-reflect{0%,100%{opacity:.66;transform:scaleX(1)}50%{opacity:.42;transform:scaleX(.94)}}
+@keyframes tide-twinkle{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.58;transform:scale(.82)}}
+}
+</style>
+<g clip-path="url(#tide-clip)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g class="tide-wb">
+<path fill="url(#tide-back-sea)" d="M-36 157Q80 97 209 128T424 151T600 138Q709 107 836 139V187H-36Z"/>
+</g>
+<g transform="translate(684 136)">
+<g class="tide-duck">
+<g transform="translate(-38 -51.5) scale(.58)" stroke="#0a1034" stroke-width="5">
+<path fill="url(#tide-rubber)" d="M44 33L52 40Q76 47 110 41Q144 35 166 13Q178 1 186 16C198 46 186 80 150 94C106 111 22 111-24 98C-54 88-54 55-35 37Z"/>
+<path fill="#ff7734" stroke="none" d="M-40 73Q24 100 120 84Q168 74 184 38C188 74 160 93 122 102C60 113-20 107-40 73Z"/>
+<path fill="#ffab18" stroke="none" opacity=".52" d="M28 60Q78 57 120 47Q108 75 60 81Q34 81 28 60Z"/>
+<path stroke="#fff495" stroke-width="5.2" d="M-37 56Q-42 68-34 78M40 60Q78 58 112 49M158 28Q171 15 178 21"/>
+<path stroke="#da741e" stroke-width="3.8" d="M32 63Q74 72 122 49Q110 73 68 81Q45 83 34 75"/>
+<path fill="url(#tide-rubber)" d="M-22 60Q-44 44-38 20Q-64-25-30-53Q0-77 31-53Q58-33 44 5Q38 21 52 41"/>
+<path fill="#ffab18" stroke="none" d="M-28 25q38 6 68-32q-14 40-12 58q-20 14-46-1Z"/>
+<path fill="#fff592" stroke="none" d="M-28-47Q-8-69 20-50Q-9-55-28-39Z"/>
+<path fill="#ff7541" stroke-width="4.3" d="M-28 1Q-41-13-54-6Q-62-1-76-3Q-69 15-56 17Q-36 18-28 1Z"/>
+<path stroke-width="2.6" d="M-74-2Q-53 6-37 1"/>
+<path stroke-width="7" d="M-51-27L43-23"/>
+<path fill="#101437" stroke-width="4" d="M-49-26q0 26 19 21 11-2 12-20m5 1Q-9 1 11-4q12-2 15-19"/>
+<path stroke="#6693c8" stroke-width="3" d="M-38-22l-6 9m47-8-8 12m16-12L4-12"/>
+<path stroke="#fb7952" stroke-width="6" d="M9 5l8-2"/>
+</g>
+</g>
+</g>
+<g class="tide-wf">
+<path fill="url(#tide-front-sea)" d="M-36 144Q31 128 157 150T383 150Q490 130 598 140T836 140V187H-36Z"/>
+<ellipse cx="686" cy="147" rx="64" ry="7.5" fill="#06163a" opacity=".5"/>
+<g transform="translate(686 153)">
+<g class="tide-ref">
+<ellipse rx="54" ry="7.5" fill="url(#tide-duck-glow)"/>
+<path stroke="#6ef4ff" stroke-width="1.4" opacity=".76" d="M-48-5.5Q-10-2.5 28-5M-30 1.5Q4 4 38 1"/>
+<path stroke="#ffe27a" stroke-width="1.2" opacity=".46" d="M-24-1Q4 1 26-1M-12 5.5Q5 6.5 18 5.5"/>
+</g>
+</g>
+<path stroke="url(#tide-crest)" stroke-width="2.5" d="M-36 144Q31 128 157 150T383 150Q490 130 598 140T836 140"/>
+<path stroke="#aaf8ff" stroke-width="2" opacity=".75" d="M529 139Q563 137 604 141M735 145Q766 145 802 142"/>
+<g class="tide-g1" stroke="#6cefff" opacity=".52">
+<path stroke-width="2" d="M62 154Q102 152.5 142 154M358 163Q391 161 425 163M522 153Q562 151.8 598 153"/>
+<path stroke-width="1" d="M188 164Q216 163.2 242 164M456 165Q484 164.2 510 165"/>
+</g>
+<g class="tide-g2" stroke="#a6fbff" opacity=".4">
+<path stroke-width="1.5" d="M251 171Q284 170 312 171M418 150.5Q448 149.6 476 150.5M726 162Q754 161.2 778 162"/>
+</g>
+</g>
+<g transform="translate(604 29)">
+<g class="tide-t1">
+<use href="#tide-spark" fill="#ffda56"/>
+<circle r="1.8" fill="#fffbe6"/>
+</g>
+</g>
+<g transform="translate(742 34)">
+<g class="tide-t2">
+<use href="#tide-spark" transform="scale(.78)" fill="#ffe16d"/>
+<circle r="1.4" fill="#fffbe6"/>
+</g>
+</g>
+</g>
+</svg>

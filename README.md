@@ -29,6 +29,13 @@
 
 </details>
 
+<p><picture>
+  <source media="(max-width: 899px) and (prefers-reduced-motion: reduce)" srcset="art/still/tech-stack-mobile.svg">
+  <source media="(max-width: 899px)" srcset="art/tech-stack-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="art/still/tech-stack.svg">
+  <img src="art/tech-stack.svg" width="100%" alt="Tech Stack &amp; Languages. Shares by bytes of code across my public, non-fork GitHub repositories.">
+</picture></p>
+
 ## What surfaced
 
 <p><a href="https://github.com/Shrek696/Jarvis-Desktop"><picture>

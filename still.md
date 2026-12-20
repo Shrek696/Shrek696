@@ -23,6 +23,11 @@
 
 </details>
 
+<p><picture>
+  <source media="(max-width: 899px)" srcset="art/still/tech-stack-mobile.svg">
+  <img src="art/still/tech-stack.svg" width="100%" alt="Tech Stack &amp; Languages. Shares by bytes of code across my public, non-fork GitHub repositories.">
+</picture></p>
+
 ## What surfaced
 
 <p><a href="https://github.com/Shrek696/Jarvis-Desktop"><img src="art/still/jarvis.svg" width="100%" alt="Jarvis Desktop · Windows assistant · View repository"></a></p>
