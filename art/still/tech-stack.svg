@@ -1,21 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1672" height="518" viewBox="0 0 1672 518" font-family="Arial, Helvetica, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" width="1672" height="667" viewBox="0 0 1672 667" font-family="Arial, Helvetica, sans-serif" stroke-linecap="round" stroke-linejoin="round">
 <title>Tech Stack &amp; Languages</title>
-<desc>Updated 2026-12-20 UTC. 1,232,176 bytes in 8 public, non-fork repositories owned by Shrek696. JavaScript 33.68% (415,005 bytes), TypeScript 29.49% (363,408 bytes), Rust 25.04% (308,538 bytes), CSS 7.42% (91,389 bytes), Python 3.25% (40,024 bytes), HTML 1.12% (13,812 bytes)</desc>
+<desc>Updated 2026-12-21 UTC. 4,492,883 bytes in 25 public, non-fork repositories owned by Shrek696. TypeScript 44.49% (1,998,885 bytes), JavaScript 22.95% (1,031,332 bytes), Rust 14.31% (642,978 bytes), CSS 7.71% (346,379 bytes), Python 7.54% (338,938 bytes), HTML 2.42% (108,708 bytes), C# 0.49% (22,171 bytes), PowerShell 0.04% (1,875 bytes), Batchfile 0.04% (1,617 bytes)</desc>
 <defs><linearGradient id="card" x1="0" y1="0" x2=".95" y2="1"><stop offset="0.0%" stop-color="#0e1522"/><stop offset="100.0%" stop-color="#090e16"/></linearGradient>
-<clipPath id="water"><rect x="1" y="1" width="798" height="392" rx="21"/></clipPath></defs>
+<clipPath id="water"><rect x="1" y="1" width="798" height="541" rx="21"/></clipPath></defs>
 
-<rect x="0" y="0" width="1672" height="518" rx="28" fill="#05070b" />
+<rect x="0" y="0" width="1672" height="667" rx="28" fill="#05070b" />
 <path d="M55 35L40 50L55 65M82 35L97 50L82 65M75 29L62 71" fill="none" stroke="#62dff3" stroke-width="5.2" /><text x="120" y="63" fill="#f4f7fc" font-size="39" font-weight="700" textLength="461" lengthAdjust="spacingAndGlyphs">Tech Stack &amp; Languages</text>
-<text x="1632" y="60" fill="#a9bad1" font-size="24" font-weight="400" text-anchor="end">20 Dec 2026</text>
+<text x="1632" y="60" fill="#a9bad1" font-size="24" font-weight="400" text-anchor="end">21 Dec 2026</text>
 
-<path d="M824 297.0h24" fill="none" stroke="#305369" stroke-width="5" /><path d="M824 297.0h24" fill="none" stroke="#62dff3" stroke-width="1.6" />
-<g transform="translate(24 100)"><rect x="1" y="1" width="798" height="392" rx="22" fill="url(#card)" stroke="#29374b" stroke-width="1.6"/><text x="40" y="67" fill="#f4f7fc" font-size="30" font-weight="700" textLength="346" lengthAdjust="spacingAndGlyphs">Professional Vibe Coder</text>
+<path d="M824 371.5h24" fill="none" stroke="#305369" stroke-width="5" /><path d="M824 371.5h24" fill="none" stroke="#62dff3" stroke-width="1.6" />
+<g transform="translate(24 100)"><rect x="1" y="1" width="798" height="541" rx="22" fill="url(#card)" stroke="#29374b" stroke-width="1.6"/><text x="40" y="67" fill="#f4f7fc" font-size="30" font-weight="700" textLength="346" lengthAdjust="spacingAndGlyphs">Professional Vibe Coder</text>
 <text x="402" y="66" fill="#8899ad" font-size="31" font-weight="400" >|</text>
 <text x="426" y="67" fill="#c8d3e2" font-size="30" font-weight="400" textLength="293" lengthAdjust="spacingAndGlyphs">Full Stack Subscriber</text>
 <text x="40" y="130" fill="#a9bad1" font-size="21" font-weight="700" letter-spacing="3.1">CORE TECHNOLOGIES</text>
-<g transform="translate(40 156)"><rect x="0" y="0" width="218" height="57" rx="28.5" fill="#f1e05a" fill-opacity=".085" stroke="#f1e05a" stroke-width="1.6" stroke-opacity=".44"/><rect x="1" y="1" width="216" height="55" rx="27.5" fill="#f1e05a" class="glint phase-0" opacity="0"/><circle cx="29" cy="28.5" r="14" fill="#f1e05a" class="beacon phase-0" opacity="0"/><circle cx="29" cy="28.5" r="8.5" fill="#f1e05a" /><text x="49" y="37" fill="#f1e05a" font-size="25.5" font-weight="700" >JavaScript</text>
+<g transform="translate(40 156)"><rect x="0" y="0" width="222" height="57" rx="28.5" fill="#599dff" fill-opacity=".085" stroke="#599dff" stroke-width="1.6" stroke-opacity=".44"/><rect x="1" y="1" width="220" height="55" rx="27.5" fill="#599dff" class="glint phase-0" opacity="0"/><circle cx="29" cy="28.5" r="14" fill="#599dff" class="beacon phase-0" opacity="0"/><circle cx="29" cy="28.5" r="8.5" fill="#599dff" /><text x="49" y="37" fill="#599dff" font-size="25.5" font-weight="700" >TypeScript</text>
 </g>
-<g transform="translate(274 156)"><rect x="0" y="0" width="222" height="57" rx="28.5" fill="#599dff" fill-opacity=".085" stroke="#599dff" stroke-width="1.6" stroke-opacity=".44"/><rect x="1" y="1" width="220" height="55" rx="27.5" fill="#599dff" class="glint phase-1" opacity="0"/><circle cx="29" cy="28.5" r="14" fill="#599dff" class="beacon phase-1" opacity="0"/><circle cx="29" cy="28.5" r="8.5" fill="#599dff" /><text x="49" y="37" fill="#599dff" font-size="25.5" font-weight="700" >TypeScript</text>
+<g transform="translate(278 156)"><rect x="0" y="0" width="218" height="57" rx="28.5" fill="#f1e05a" fill-opacity=".085" stroke="#f1e05a" stroke-width="1.6" stroke-opacity=".44"/><rect x="1" y="1" width="216" height="55" rx="27.5" fill="#f1e05a" class="glint phase-1" opacity="0"/><circle cx="29" cy="28.5" r="14" fill="#f1e05a" class="beacon phase-1" opacity="0"/><circle cx="29" cy="28.5" r="8.5" fill="#f1e05a" /><text x="49" y="37" fill="#f1e05a" font-size="25.5" font-weight="700" >JavaScript</text>
 </g>
 <g transform="translate(512 156)"><rect x="0" y="0" width="148" height="57" rx="28.5" fill="#dea584" fill-opacity=".085" stroke="#dea584" stroke-width="1.6" stroke-opacity=".44"/><rect x="1" y="1" width="146" height="55" rx="27.5" fill="#dea584" class="glint phase-2" opacity="0"/><circle cx="29" cy="28.5" r="14" fill="#dea584" class="beacon phase-2" opacity="0"/><circle cx="29" cy="28.5" r="8.5" fill="#dea584" /><text x="49" y="37" fill="#dea584" font-size="25.5" font-weight="700" >Rust</text>
 </g>
@@ -25,7 +25,13 @@
 </g>
 <g transform="translate(380 232)"><rect x="0" y="0" width="168" height="57" rx="28.5" fill="#f06748" fill-opacity=".085" stroke="#f06748" stroke-width="1.6" stroke-opacity=".44"/><rect x="1" y="1" width="166" height="55" rx="27.5" fill="#f06748" class="glint phase-5" opacity="0"/><circle cx="29" cy="28.5" r="14" fill="#f06748" class="beacon phase-5" opacity="0"/><circle cx="29" cy="28.5" r="8.5" fill="#f06748" /><text x="49" y="37" fill="#f06748" font-size="25.5" font-weight="700" >HTML</text>
 </g>
-<g clip-path="url(#water)"><g transform="translate(0 216)">
+<g transform="translate(40 308)"><rect x="0" y="0" width="122" height="57" rx="28.5" fill="#aa93e7" fill-opacity=".085" stroke="#aa93e7" stroke-width="1.6" stroke-opacity=".44"/><rect x="1" y="1" width="120" height="55" rx="27.5" fill="#aa93e7" class="glint phase-0" opacity="0"/><circle cx="29" cy="28.5" r="14" fill="#aa93e7" class="beacon phase-0" opacity="0"/><circle cx="29" cy="28.5" r="8.5" fill="#aa93e7" /><text x="49" y="37" fill="#aa93e7" font-size="25.5" font-weight="700" >C#</text>
+</g>
+<g transform="translate(178 308)"><rect x="0" y="0" width="226" height="57" rx="28.5" fill="#54a4ec" fill-opacity=".085" stroke="#54a4ec" stroke-width="1.6" stroke-opacity=".44"/><rect x="1" y="1" width="224" height="55" rx="27.5" fill="#54a4ec" class="glint phase-1" opacity="0"/><circle cx="29" cy="28.5" r="14" fill="#54a4ec" class="beacon phase-1" opacity="0"/><circle cx="29" cy="28.5" r="8.5" fill="#54a4ec" /><text x="49" y="37" fill="#54a4ec" font-size="25.5" font-weight="700" >PowerShell</text>
+</g>
+<g transform="translate(420 308)"><rect x="0" y="0" width="217" height="57" rx="28.5" fill="#8d9af3" fill-opacity=".085" stroke="#8d9af3" stroke-width="1.6" stroke-opacity=".44"/><rect x="1" y="1" width="215" height="55" rx="27.5" fill="#8d9af3" class="glint phase-2" opacity="0"/><circle cx="29" cy="28.5" r="14" fill="#8d9af3" class="beacon phase-2" opacity="0"/><circle cx="29" cy="28.5" r="8.5" fill="#8d9af3" /><text x="49" y="37" fill="#8d9af3" font-size="25.5" font-weight="700" >Batchfile</text>
+</g>
+<g clip-path="url(#water)"><g transform="translate(0 365)">
 <defs>
 <clipPath id="tide-clip"><rect width="800" height="178"/></clipPath>
 <linearGradient id="tide-rubber" x2="0" y2="1">
@@ -117,20 +123,26 @@
 </g>
 </g>
 
-<g transform="translate(848 100)"><rect x="1" y="1" width="798" height="392" rx="22" fill="url(#card)" stroke="#29374b" stroke-width="1.6"/><g transform="translate(190 177.0)"><g class="ring-root"><defs><mask id="ring-mask" maskUnits="userSpaceOnUse" x="-150" y="-150" width="300" height="300"><circle class="ring-sweep" cx="0" cy="0" r="124" fill="none" stroke="#ffffff" stroke-width="44" stroke-linecap="butt" transform="rotate(-90)"/></mask></defs><use class="ring-prepaint" href="#ring-art" opacity="0"/><g class="ring-reveal"><g id="ring-art"><path d="M0.000 -144.000A144 144 0 0 1 123.107 74.704L88.910 53.953A104 104 0 0 0 0.000 -104.000Z" fill="#f1e05a"/><path d="M123.107 74.704A144 144 0 0 1 -106.042 97.422L-76.586 70.361A104 104 0 0 0 88.910 53.953Z" fill="#599dff"/><path d="M-106.042 97.422A144 144 0 0 1 -97.155 -106.287L-70.167 -76.763A104 104 0 0 0 -76.586 70.361Z" fill="#dea584"/><path d="M-97.155 -106.287A144 144 0 0 1 -39.037 -138.608L-28.193 -100.106A104 104 0 0 0 -70.167 -76.763Z" fill="#bd89ff"/><path d="M-39.037 -138.608A144 144 0 0 1 -10.134 -143.643L-7.319 -103.742A104 104 0 0 0 -28.193 -100.106Z" fill="#52ced3"/><path d="M-10.134 -143.643A144 144 0 0 1 -0.000 -144.000L-0.000 -104.000A104 104 0 0 0 -7.319 -103.742Z" fill="#f06748"/><line x1="0.000" y1="-104.000" x2="0.000" y2="-144.000" stroke="#0b111c" stroke-width="2" stroke-linecap="butt"/><line x1="88.910" y1="53.953" x2="123.107" y2="74.704" stroke="#0b111c" stroke-width="2" stroke-linecap="butt"/><line x1="-76.586" y1="70.361" x2="-106.042" y2="97.422" stroke="#0b111c" stroke-width="2" stroke-linecap="butt"/><line x1="-70.167" y1="-76.763" x2="-97.155" y2="-106.287" stroke="#0b111c" stroke-width="2" stroke-linecap="butt"/><line x1="-28.193" y1="-100.106" x2="-39.037" y2="-138.608" stroke="#0b111c" stroke-width="2" stroke-linecap="butt"/><line x1="-7.319" y1="-103.742" x2="-10.134" y2="-143.643" stroke="#0b111c" stroke-width="2" stroke-linecap="butt"/></g></g><text x="0" y="5" text-anchor="middle" fill="#ffffff" font-size="58" font-weight="700">6</text><text x="0" y="42" text-anchor="middle" fill="#b3c4db" font-size="24" font-weight="400">languages</text></g></g>
-<circle cx="388" cy="44.25" r="9.5" fill="#f1e05a" /><text x="416" y="53.25" fill="#f4f7fc" font-size="27" font-weight="400" >JavaScript</text>
-<text x="756" y="53.25" fill="#e2eaf7" font-size="26.5" font-weight="700" text-anchor="end">33.68%</text>
-<circle cx="388" cy="93.75" r="9.5" fill="#599dff" /><text x="416" y="102.75" fill="#f4f7fc" font-size="27" font-weight="400" >TypeScript</text>
-<text x="756" y="102.75" fill="#e2eaf7" font-size="26.5" font-weight="700" text-anchor="end">29.49%</text>
-<circle cx="388" cy="143.25" r="9.5" fill="#dea584" /><text x="416" y="152.25" fill="#f4f7fc" font-size="27" font-weight="400" >Rust</text>
-<text x="756" y="152.25" fill="#e2eaf7" font-size="26.5" font-weight="700" text-anchor="end">25.04%</text>
-<circle cx="388" cy="192.75" r="9.5" fill="#bd89ff" /><text x="416" y="201.75" fill="#f4f7fc" font-size="27" font-weight="400" >CSS</text>
-<text x="756" y="201.75" fill="#e2eaf7" font-size="26.5" font-weight="700" text-anchor="end">7.42%</text>
-<circle cx="388" cy="242.25" r="9.5" fill="#52ced3" /><text x="416" y="251.25" fill="#f4f7fc" font-size="27" font-weight="400" >Python</text>
-<text x="756" y="251.25" fill="#e2eaf7" font-size="26.5" font-weight="700" text-anchor="end">3.25%</text>
-<circle cx="388" cy="291.75" r="9.5" fill="#f06748" /><text x="416" y="300.75" fill="#f4f7fc" font-size="27" font-weight="400" >HTML</text>
-<text x="756" y="300.75" fill="#e2eaf7" font-size="26.5" font-weight="700" text-anchor="end">1.12%</text>
-<text x="400" y="364" fill="#a9bad1" font-size="25" font-weight="400" text-anchor="middle">1.23 MB of code  ·  8 public repositories</text>
+<g transform="translate(848 100)"><rect x="1" y="1" width="798" height="541" rx="22" fill="url(#card)" stroke="#29374b" stroke-width="1.6"/><g transform="translate(190 251.5)"><g class="ring-root"><defs><mask id="ring-mask" maskUnits="userSpaceOnUse" x="-150" y="-150" width="300" height="300"><circle class="ring-sweep" cx="0" cy="0" r="124" fill="none" stroke="#ffffff" stroke-width="44" stroke-linecap="butt" transform="rotate(-90)"/></mask></defs><use class="ring-prepaint" href="#ring-art" opacity="0"/><g class="ring-reveal"><g id="ring-art"><path d="M0.000 -144.000A144 144 0 0 1 48.863 135.456L35.290 97.830A104 104 0 0 0 0.000 -104.000Z" fill="#599dff"/><path d="M48.863 135.456A144 144 0 0 1 -128.078 65.819L-92.500 47.536A104 104 0 0 0 35.290 97.830Z" fill="#f1e05a"/><path d="M-128.078 65.819A144 144 0 0 1 -131.220 -59.306L-94.770 -42.832A104 104 0 0 0 -92.500 47.536Z" fill="#dea584"/><path d="M-131.220 -59.306A144 144 0 0 1 -88.506 -113.590L-63.921 -82.037A104 104 0 0 0 -94.770 -42.832Z" fill="#bd89ff"/><path d="M-88.506 -113.590A144 144 0 0 1 -26.901 -141.465L-19.428 -102.169A104 104 0 0 0 -63.921 -82.037Z" fill="#52ced3"/><path d="M-26.901 -141.465A144 144 0 0 1 -5.167 -143.907L-3.732 -103.933A104 104 0 0 0 -19.428 -102.169Z" fill="#f06748"/><path d="M-5.167 -143.907A144 144 0 0 1 -0.703 -143.998L-0.508 -103.999A104 104 0 0 0 -3.732 -103.933Z" fill="#aa93e7"/><path d="M-0.703 -143.998A144 144 0 0 1 -0.326 -144.000L-0.235 -104.000A104 104 0 0 0 -0.508 -103.999Z" fill="#54a4ec"/><path d="M-0.326 -144.000A144 144 0 0 1 -0.000 -144.000L-0.000 -104.000A104 104 0 0 0 -0.235 -104.000Z" fill="#8d9af3"/><line x1="0.000" y1="-104.000" x2="0.000" y2="-144.000" stroke="#0b111c" stroke-width="0.12" stroke-linecap="butt"/><line x1="35.290" y1="97.830" x2="48.863" y2="135.456" stroke="#0b111c" stroke-width="2" stroke-linecap="butt"/><line x1="-92.500" y1="47.536" x2="-128.078" y2="65.819" stroke="#0b111c" stroke-width="2" stroke-linecap="butt"/><line x1="-94.770" y1="-42.832" x2="-131.220" y2="-59.306" stroke="#0b111c" stroke-width="2" stroke-linecap="butt"/><line x1="-63.921" y1="-82.037" x2="-88.506" y2="-113.590" stroke="#0b111c" stroke-width="2" stroke-linecap="butt"/><line x1="-19.428" y1="-102.169" x2="-26.901" y2="-141.465" stroke="#0b111c" stroke-width="2" stroke-linecap="butt"/><line x1="-3.732" y1="-103.933" x2="-5.167" y2="-143.907" stroke="#0b111c" stroke-width="1.61" stroke-linecap="butt"/><line x1="-0.508" y1="-103.999" x2="-0.703" y2="-143.998" stroke="#0b111c" stroke-width="0.14" stroke-linecap="butt"/><line x1="-0.235" y1="-104.000" x2="-0.326" y2="-144.000" stroke="#0b111c" stroke-width="0.12" stroke-linecap="butt"/></g></g><text x="0" y="5" text-anchor="middle" fill="#ffffff" font-size="58" font-weight="700">9</text><text x="0" y="42" text-anchor="middle" fill="#b3c4db" font-size="24" font-weight="400">languages</text></g></g>
+<circle cx="388" cy="44.5" r="9.5" fill="#599dff" /><text x="416" y="53.5" fill="#f4f7fc" font-size="27" font-weight="400" >TypeScript</text>
+<text x="756" y="53.5" fill="#e2eaf7" font-size="26.5" font-weight="700" text-anchor="end">44.49%</text>
+<circle cx="388" cy="94.0" r="9.5" fill="#f1e05a" /><text x="416" y="103.0" fill="#f4f7fc" font-size="27" font-weight="400" >JavaScript</text>
+<text x="756" y="103.0" fill="#e2eaf7" font-size="26.5" font-weight="700" text-anchor="end">22.95%</text>
+<circle cx="388" cy="143.5" r="9.5" fill="#dea584" /><text x="416" y="152.5" fill="#f4f7fc" font-size="27" font-weight="400" >Rust</text>
+<text x="756" y="152.5" fill="#e2eaf7" font-size="26.5" font-weight="700" text-anchor="end">14.31%</text>
+<circle cx="388" cy="193.0" r="9.5" fill="#bd89ff" /><text x="416" y="202.0" fill="#f4f7fc" font-size="27" font-weight="400" >CSS</text>
+<text x="756" y="202.0" fill="#e2eaf7" font-size="26.5" font-weight="700" text-anchor="end">7.71%</text>
+<circle cx="388" cy="242.5" r="9.5" fill="#52ced3" /><text x="416" y="251.5" fill="#f4f7fc" font-size="27" font-weight="400" >Python</text>
+<text x="756" y="251.5" fill="#e2eaf7" font-size="26.5" font-weight="700" text-anchor="end">7.54%</text>
+<circle cx="388" cy="292.0" r="9.5" fill="#f06748" /><text x="416" y="301.0" fill="#f4f7fc" font-size="27" font-weight="400" >HTML</text>
+<text x="756" y="301.0" fill="#e2eaf7" font-size="26.5" font-weight="700" text-anchor="end">2.42%</text>
+<circle cx="388" cy="341.5" r="9.5" fill="#aa93e7" /><text x="416" y="350.5" fill="#f4f7fc" font-size="27" font-weight="400" >C#</text>
+<text x="756" y="350.5" fill="#e2eaf7" font-size="26.5" font-weight="700" text-anchor="end">0.49%</text>
+<circle cx="388" cy="391.0" r="9.5" fill="#54a4ec" /><text x="416" y="400.0" fill="#f4f7fc" font-size="27" font-weight="400" >PowerShell</text>
+<text x="756" y="400.0" fill="#e2eaf7" font-size="26.5" font-weight="700" text-anchor="end">0.04%</text>
+<circle cx="388" cy="440.5" r="9.5" fill="#8d9af3" /><text x="416" y="449.5" fill="#f4f7fc" font-size="27" font-weight="400" >Batchfile</text>
+<text x="756" y="449.5" fill="#e2eaf7" font-size="26.5" font-weight="700" text-anchor="end">0.04%</text>
+<text x="400" y="513" fill="#a9bad1" font-size="25" font-weight="400" text-anchor="middle">4.49 MB of code  ·  25 public repositories</text>
 </g>
 
 </svg>
