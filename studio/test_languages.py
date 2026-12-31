@@ -1,10 +1,10 @@
 import math
 import unittest
 from datetime import date
-from unittest.mock import Mock, call
+from unittest.mock import Mock, call, patch
 from xml.etree import ElementTree as ET
 
-from languages import collect, percentage, size_label
+from languages import collect, percentage, public_get, size_label
 from ring import ring
 from tech_stack import render_all
 
@@ -22,6 +22,34 @@ def repo(repo_id, name, **overrides):
         "visibility": "public",
         **overrides,
     }
+
+
+class PublicGetTests(unittest.TestCase):
+    @patch("os.environ", {"GH_TOKEN": "test-token"})
+    @patch("languages.subprocess.run")
+    def test_token_is_sent_only_via_stdin(self, run):
+        run.return_value.stdout = b'{"Python": 1}\n200'
+
+        self.assertEqual(public_get("/repos/Shrek696/example/languages"), {"Python": 1})
+
+        run.assert_called_once()
+        args = run.call_args.args[0]
+        self.assertIn(("--header", "@-"), zip(args, args[1:]))
+        self.assertNotIn("test-token", " ".join(args))
+        self.assertEqual(run.call_args.kwargs["input"], b"Authorization: Bearer test-token\n")
+
+    def test_missing_or_empty_token_uses_anonymous_request(self):
+        for env in ({}, {"GH_TOKEN": ""}):
+            with self.subTest(env=env), patch("os.environ", env), patch("languages.subprocess.run") as run:
+                run.return_value.stdout = b"[]\n200"
+
+                self.assertEqual(public_get(REPOS + "1"), [])
+
+                run.assert_called_once()
+                args = run.call_args.args[0]
+                self.assertNotIn("@-", args)
+                self.assertNotIn("Authorization:", " ".join(args))
+                self.assertEqual(run.call_args.kwargs["input"], b"")
 
 
 class CollectTests(unittest.TestCase):

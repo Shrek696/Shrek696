@@ -28,6 +28,8 @@ jobs:
           persist-credentials: false
 
       - name: Test the calculations and render from public data
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           python3 -B -m unittest discover -s studio
           python3 -B studio/tech_stack.py

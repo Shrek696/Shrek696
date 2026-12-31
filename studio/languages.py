@@ -1,5 +1,6 @@
 """GitHub language totals, in bytes, for public repositories owned by Shrek696."""
 import json
+import os
 import re
 import subprocess
 from collections import Counter
@@ -10,17 +11,25 @@ PAGE_SIZE = 100
 
 
 def public_get(path):
-    """Use the host's TLS trust store. No curl config, login, redirects or API token."""
+    """Fetch public GitHub data, passing GH_TOKEN via curl's stdin when available."""
+    token = os.environ.get("GH_TOKEN", "")
+    auth_args = []
+    auth_header = b""
+    if token:
+        auth_args = ["--header", "@-"]
+        auth_header = f"Authorization: Bearer {token}\n".encode()
+
     response = subprocess.run(
         [
             "curl", "--disable", "--fail", "--silent", "--show-error",
             "--connect-timeout", "10", "--max-time", "25", "--retry", "2",
             "--retry-max-time", "60", "--header", "Accept: application/vnd.github+json",
             "--header", "X-GitHub-Api-Version: 2022-11-28",
+            *auth_args,
             "--user-agent", "Shrek696-public-languages",
             "--write-out", "\n%{http_code}", "https://api.github.com" + path,
         ],
-        check=True, stdout=subprocess.PIPE, timeout=100,
+        input=auth_header, check=True, stdout=subprocess.PIPE, timeout=100,
     )
     body, _, status = response.stdout.rpartition(b"\n")
     if status != b"200":
